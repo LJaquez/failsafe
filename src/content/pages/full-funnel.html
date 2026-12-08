@@ -1,0 +1,1277 @@
+---
+title: "FailSafe Media | Done-For-You Funnels For NH Service Businesses"
+description: "FailSafe Media builds and runs a full funnel for New Hampshire service businesses: strategy, ads, content, and fast follow-up that turn content into booked jobs."
+permalink: "/full-funnel/"
+
+---
+
+{% block head %}
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    
+    <meta name="theme-color" content="#0a0a0a">
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '28709872055349414');
+    fbq('track', 'PageView');
+    </script>
+    <!-- End Meta Pixel Code -->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23000000'/%3E%3Cpath d='M19 5h5.5L13 27H7.5z' fill='%23c8001b'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=Caveat:wght@600;700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+    /*
+    VERSION 3. Layout: logo, hero (headline, stepped funnel overview, CTA), our work (four
+    equal case study cards, Exeter Paint first), the full funnel as sketchbook scenes, our part
+    vs your part, three teams, FAQ, qualify quiz that ends on Ben's calendar.
+    Each section can be switched off in CONFIG.show.
+
+    TYPE SCALE (keep text in this range so nothing reads too small or too big):
+    page title 28 to 44px, section title 26 to 40px, card title 20 to 26px,
+    body 16px, small text 14px, labels never under 12px.
+
+    BRAND FONTS: Sifonn Pro and Drupadi lead the stacks below. Add licensed files with
+    @font-face when ready. Until then the page falls back to Archivo and Public Sans.
+    */
+    :root {
+    --bg: #0a0a0a;
+    --surface: #111111;
+    --border: #2b2b2b;
+    --fg: #ffffff;
+    --muted: #a8a8a8;
+    --red: #c8001b;
+    --red-hot: #ff4d63;          /* lighter red for small text on black */
+    --ink: #0a0a0a;
+    --paper: #fafafa;
+    --glow: 0 0 60px -10px rgba(200, 0, 27, 0.55);
+    --shadow: 0 8px 30px -12px rgba(0, 0, 0, 0.7);
+    --display: "Sifonn Pro", "Drupadi", "Archivo", system-ui, sans-serif;
+    --body: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --hand: "Caveat", "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive;
+    color-scheme: dark;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+    margin: 0; background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 16px; line-height: 1.6; overflow-x: hidden;
+    background-image: radial-gradient(ellipse at top, rgba(200, 0, 27, 0.12) 0%, rgba(0, 0, 0, 0) 60%);
+    background-size: 100% 70vh; background-repeat: no-repeat;
+    }
+    img, video, iframe { max-width: 100%; }
+    a { color: inherit; }
+    h1, h2, h3, h4 { font-family: var(--display); font-weight: 800; text-wrap: balance; margin: 0; }
+    p { margin: 0; }
+    :focus-visible { outline: 2px solid var(--red-hot); outline-offset: 3px; }
+    .wrap { width: 100%; margin-inline: auto; padding-inline: 16px; }
+    .w-6xl { max-width: 72rem; }
+    .w-3xl { max-width: 48rem; }
+    [hidden] { display: none !important; }
+
+    /* Template mode bar */
+    .tbar { background: #2a0a10; border-bottom: 1px solid var(--red); padding: 10px 16px; font-size: 14px; }
+    .tbar summary { cursor: pointer; font-weight: 700; }
+    .tbar ul { margin: 10px 0 0; padding-left: 18px; columns: 2 18rem; }
+
+    /* Logo */
+    .top { display: flex; justify-content: center; padding: 14px 16px 10px; }
+    .logo { display: block; width: min(46vw, 170px); color: #fff; text-decoration: none; }
+    .logo svg { display: block; width: 100%; height: auto; aspect-ratio: 1470 / 327; }
+
+    /* Reveal on scroll (only when motion is allowed) */
+    .anim .reveal { transition: opacity 0.6s ease var(--d, 0s), transform 0.6s ease var(--d, 0s); }
+    .anim .reveal:not(.in) { opacity: 0; transform: translateY(12px); }
+
+    /* Hero */
+    .hero { text-align: center; padding-block: 8px 48px; }
+    .hero h1 {
+    font-size: clamp(1.75rem, 1.1rem + 2.2vw, 2.75rem); line-height: 1.15; font-weight: 800; text-transform: uppercase;
+    font-stretch: 106%; letter-spacing: 0; max-width: 52rem; margin-inline: auto;
+    }
+    .hero h1 em { font-style: italic; white-space: nowrap; }
+    .hl {
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M3 0H100L97 100H0Z' fill='%23c8001b'/%3E%3C/svg%3E") center / 100% 92% no-repeat;
+    padding: 0.04em 0.22em; margin-inline: -0.06em; -webkit-box-decoration-break: clone; box-decoration-break: clone;
+    }
+    .hero .sub { color: #d4d4d4; max-width: 38rem; margin: 18px auto 0; font-size: clamp(1rem, 0.95rem + 0.3vw, 1.125rem); line-height: 1.6; }
+    .hero-video { margin: 32px auto 0; max-width: 56rem; }
+    .vsl-cover { position: absolute; inset: 0; z-index: 2; display: grid; place-items: center; padding: 0; border: 0; background: transparent; cursor: pointer; }
+    .vsl-cover:focus-visible { outline: 2px solid var(--red-hot); outline-offset: -4px; }
+    .vsl-sound { display: inline-flex; align-items: center; gap: 10px; padding: 14px 24px; border: 0; border-radius: 999px; background: var(--red); color: #fff; font: 800 1rem var(--display); letter-spacing: 0.04em; text-transform: uppercase; white-space: nowrap; cursor: pointer; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); animation: vslPulse 2.2s ease-in-out infinite; }
+    .vsl-cover:hover .vsl-sound { background: #e00020; }
+    @media (max-width: 639px) { .vsl-sound { padding: 11px 18px; font-size: 0.875rem; gap: 8px; } }
+    .vsl-ic { display: grid; place-items: center; }
+    @keyframes vslPulse { 0%, 100% { box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), 0 0 0 0 rgba(200, 0, 27, 0.55); } 50% { box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), 0 0 0 12px rgba(200, 0, 27, 0); } }
+    @media (prefers-reduced-motion: reduce) { .vsl-sound { animation: none; } }
+    .mediabox { position: relative; width: 100%; overflow: hidden; border-radius: 14px; border: 1px solid var(--border); background: #000; box-shadow: var(--shadow); }
+    .fill { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; object-fit: cover; }
+    .slot.vs { gap: 8px; justify-items: center; color: #cfcfcf; font-size: 0.875rem; line-height: 1.4; }
+    .slot.vs strong { font-family: var(--display); font-size: 1.125rem; text-transform: uppercase; letter-spacing: 0.04em; color: #fff; }
+    .vs-play { display: grid; place-items: center; width: 56px; height: 56px; margin-bottom: 6px; border-radius: 50%; background: var(--red); color: #fff; font-size: 1.25rem; padding-left: 3px; }
+    .slot { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; padding: 16px; background: repeating-linear-gradient(135deg, #101010 0 14px, #0b0b0b 14px 28px); color: var(--muted); font-size: 14px; outline: 2px dashed rgba(255, 77, 99, 0.5); outline-offset: -10px; }
+
+    /* Stepped funnel: every bar is one step, narrower each time, ending in a booked job */
+    .fbars { list-style: none; margin: 36px auto 0; padding: 0; max-width: 56rem; display: grid; gap: 5px; container-type: inline-size; }
+    .fbars li {
+    --st: 3cqw; --k: 1.5cqw;
+    width: calc(100% - var(--i) * var(--st)); margin-inline: auto;
+    clip-path: polygon(0 0, 100% 0, calc(100% - var(--k)) 100%, var(--k) 100%);
+    padding: 14px calc(var(--k) + 16px) 16px; min-height: 72px; text-align: center;
+    display: grid; align-content: center; gap: 2px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.07), rgba(255, 255, 255, 0)), var(--bar);
+    }
+    .fb { display: flex; align-items: baseline; justify-content: center; gap: 10px; }
+    .fb-n { font-family: var(--display); font-weight: 800; font-size: 0.875rem; color: rgba(255, 255, 255, 0.55); }
+    .fb b { font-family: var(--display); font-weight: 800; font-size: 1rem; line-height: 1.25; text-transform: uppercase; letter-spacing: 0.03em; }
+    .fb-d { font-size: 0.875rem; line-height: 1.4; color: rgba(255, 255, 255, 0.8); }
+    .fbars li.end { --bar: var(--red); }
+    .fbars li.end .fb-n { color: #fff; }
+
+    .cta-row { margin-top: 32px; display: flex; flex-direction: column; align-items: center; gap: 14px; }
+    .faq-link { display: inline-flex; align-items: center; gap: 8px; padding: 9px 18px; border: 1px solid rgba(255, 255, 255, 0.22); border-radius: 999px; color: #cfcfcf; font-size: 0.875rem; font-weight: 600; text-decoration: none; transition: color 0.2s, border-color 0.2s; }
+    .faq-link:hover { color: #fff; border-color: rgba(255, 255, 255, 0.5); }
+    .cta {
+    display: inline-flex; align-items: center; justify-content: center; text-align: center; text-decoration: none; text-wrap: balance;
+    width: 100%; max-width: 26rem; padding: 17px 28px; background: var(--red); color: #fff; border-radius: 999px; border: 0; cursor: pointer;
+    font-family: var(--display); font-weight: 800; font-size: 1rem; letter-spacing: 0.04em; text-transform: uppercase; line-height: 1.2;
+    box-shadow: var(--glow); outline: 1px solid rgba(255, 77, 99, 0.45); transition: transform 0.2s, background 0.2s;
+    }
+    .cta:hover { transform: scale(1.03); background: #e00020; }
+    .cta:disabled { opacity: 0.4; cursor: default; transform: none; box-shadow: none; }
+    .cta.sm { width: auto; padding: 14px 26px; font-size: 0.9375rem; }
+    .cta.ghost { background: transparent; box-shadow: none; outline: 1px solid rgba(255, 255, 255, 0.35); }
+
+    /* Sections */
+    .sec { position: relative; padding-block: 64px; }
+    .sec.line::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent, var(--red) 50%, transparent); }
+    .eyebrow { display: inline-block; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.18em; color: var(--red-hot); }
+    .section-title { font-size: clamp(1.625rem, 1.2rem + 1.6vw, 2.5rem); line-height: 1.18; font-weight: 800; text-transform: uppercase; font-stretch: 104%; text-align: center; max-width: 46rem; margin: 12px auto 0; }
+    .section-sub { text-align: center; color: #bdbdbd; max-width: 38rem; margin: 16px auto 0; font-size: 1.0625rem; line-height: 1.6; }
+    .head { text-align: center; }
+
+    /* Tiles */
+    .tiles { display: grid; gap: 10px; grid-template-columns: minmax(0, 1fr); }
+    .tile { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 14px; border: 1px solid var(--border); border-radius: 12px; background: rgba(10, 10, 10, 0.55); }
+    .tile .lab { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; line-height: 1.3; color: var(--muted); }
+    .tile .val { font-family: var(--display); font-weight: 800; font-size: 1.375rem; line-height: 1.1; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .tile .val.hot { color: var(--red-hot); }
+
+    /* Case study cards: all four are the same size */
+    .cases { display: grid; gap: 24px; grid-template-columns: minmax(0, 1fr); margin-top: 40px; }
+    .case { display: flex; flex-direction: column; gap: 18px; padding: 14px; border: 1px solid var(--border); border-radius: 20px; background: var(--surface); box-shadow: var(--shadow); }
+    .case.feat { border-color: rgba(255, 77, 99, 0.55); box-shadow: var(--glow); }
+    .mrow { display: grid; gap: 28px 16px; grid-template-columns: minmax(0, 1fr); }
+    .mwrap { container-type: inline-size; }
+    .mfig { margin: 0; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+    .mfig.ad { width: min(62%, 15rem); margin-inline: auto; }
+    .mcap { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; line-height: 1.3; text-transform: uppercase; text-align: center; color: var(--muted); }
+    .mediabox > iframe.fill { inset: -2px; width: calc(100% + 4px); height: calc(100% + 4px); max-width: none; }
+    .mediabox.phone { border-radius: 22px; border: 1px solid transparent; box-shadow: var(--shadow), 0 0 0 2px #2b2b2b; }
+    .adframe { pointer-events: none; }
+    .case-main { display: flex; flex-direction: column; min-width: 0; }
+    .case-body { display: flex; flex-direction: column; flex: 1; padding: 2px 8px 8px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; line-height: 1; padding: 7px 10px; border-radius: 999px; border: 1px solid rgba(255, 77, 99, 0.4); background: rgba(200, 0, 27, 0.14); }
+    .tag.solid { background: var(--red); border-color: var(--red); }
+    .case h3 { margin-top: 14px; font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.625rem); line-height: 1.25; text-transform: uppercase; font-stretch: 104%; }
+    .case .who { margin-top: 4px; color: var(--muted); font-size: 0.9375rem; }
+    .case .story { margin-top: 12px; font-size: 1rem; line-height: 1.6; color: #e6e6e6; }
+    .case .tiles { margin-top: auto; padding-top: 20px; }
+    .quote { margin: 14px 0 0; padding: 12px 16px; border-left: 3px solid var(--red); background: rgba(200, 0, 27, 0.08); border-radius: 0 10px 10px 0; font-size: 1rem; line-height: 1.55; }
+    .quote.take { padding: 14px 16px 16px; }
+    .quote.take .tk { display: block; margin-bottom: 6px; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--red-hot); }
+    .quote.take p { margin: 0; font-weight: 600; }
+    .quote.ph { color: var(--muted); font-size: 0.875rem; outline: 1px dashed rgba(255, 77, 99, 0.5); }
+
+    /* Sketchbook scenes: white paper, black ink, red accents */
+    .sk {
+    position: relative; width: 100%; max-width: 30rem; margin-inline: auto; aspect-ratio: 16 / 10; border-radius: 12px;
+    background-color: var(--paper); background-image: radial-gradient(#d4d4d4 1px, transparent 1.2px); background-size: 18px 18px;
+    box-shadow: 0 22px 40px -22px rgba(0, 0, 0, 0.9), 0 0 0 1px rgba(255, 255, 255, 0.06);
+    transform: rotate(-0.7deg);
+    }
+    .sk.flip-tilt { transform: rotate(0.7deg); }
+    .sk svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+    .sk .tape { position: absolute; top: -11px; left: 50%; width: 84px; height: 22px; margin-left: -42px; background: rgba(200, 0, 27, 0.88); transform: rotate(-3deg); box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35); }
+    .sk .scene { position: absolute; left: 14px; top: 12px; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #5a5a5a; }
+    .hand { font-family: var(--hand); font-weight: 700; fill: var(--ink); }
+    .hand.red { fill: var(--red); }
+    .sk .draw { stroke-dasharray: 1; stroke-dashoffset: 0; transition: stroke-dashoffset 1.2s ease var(--d, 0s); }
+    .sk .fade { transition: opacity 0.7s ease 0.7s; }
+    .anim .sk:not(.in) .draw { stroke-dashoffset: 1; }
+    .anim .sk:not(.in) .fade, .anim .sk:not(.in) .hand { opacity: 0; }
+    .sk .hand { transition: opacity 0.7s ease 0.9s; }
+
+    /* Process stages */
+    .stages { display: grid; gap: 28px; margin-top: 44px; }
+    .stage { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; align-items: center; padding: 20px 16px 24px; border: 1px solid #1f1f1f; border-radius: 24px; background: #0e0e0e; }
+    .stage-copy { max-width: 34rem; }
+    .stage .num { font-family: var(--display); font-weight: 800; font-size: 2.25rem; line-height: 1; color: transparent; -webkit-text-stroke: 1.5px var(--red-hot); }
+    .stage h3 { margin-top: 10px; font-size: clamp(1.375rem, 1.15rem + 0.9vw, 1.75rem); line-height: 1.22; text-transform: uppercase; font-stretch: 104%; }
+    .stage p.body { margin-top: 12px; font-size: 1rem; line-height: 1.65; color: #dcdcdc; }
+    .stage ul { margin: 16px 0 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+    .stage li { display: grid; grid-template-columns: 14px minmax(0, 1fr); gap: 12px; font-size: 0.9375rem; line-height: 1.5; color: #cfcfcf; }
+    .stage li::before { content: ""; width: 8px; height: 8px; margin-top: 8px; border-radius: 50%; background: var(--red-hot); }
+    .owners { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+    .owner { display: inline-flex; padding: 7px 12px; border-radius: 999px; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; line-height: 1; text-transform: uppercase; }
+    .owner.us { background: var(--red); color: #fff; }
+    .owner.you { background: #fff; color: var(--ink); }
+    .upgrade { margin-top: 16px; padding: 12px 14px; border-radius: 12px; border: 1px dashed rgba(255, 77, 99, 0.6); font-size: 0.9375rem; line-height: 1.5; color: #eee; }
+    .upgrade b { display: block; margin-bottom: 4px; color: var(--red-hot); text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.75rem; }
+
+    /* Our part vs your part */
+    .parts { margin-top: 40px; display: grid; gap: 20px; grid-template-columns: minmax(0, 1fr); align-items: stretch; }
+    .part { border-radius: 24px; padding: 28px 22px; }
+    .part .k { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; }
+    .part h3 { margin-top: 6px; font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.125rem); line-height: 1.15; text-transform: uppercase; font-stretch: 104%; }
+    .part ol { list-style: none; margin: 20px 0 0; padding: 0; display: grid; gap: 12px; counter-reset: p; }
+    .part li { counter-increment: p; display: grid; grid-template-columns: 2.25rem minmax(0, 1fr); gap: 12px; align-items: start; font-size: 1rem; line-height: 1.5; }
+    .part li::before { content: counter(p, decimal-leading-zero); font-family: var(--display); font-weight: 800; font-size: 0.9375rem; line-height: 1.6; }
+    .part.us { background: linear-gradient(160deg, #d4001d, #8f0014); color: #fff; box-shadow: 0 30px 70px -34px rgba(200, 0, 27, 0.9); }
+    .part.us .k { color: rgba(255, 255, 255, 0.85); }
+    .part.us li::before { color: rgba(255, 255, 255, 0.7); }
+    .part.you { background: #fff; color: var(--ink); display: flex; flex-direction: column; }
+    .part.you .k { color: var(--red); }
+    .part.you li { font-size: 1.125rem; font-weight: 600; }
+    .part.you li small { display: block; margin-top: 4px; font-weight: 500; font-size: 0.9375rem; line-height: 1.5; color: #555; }
+    .part.you li::before { color: var(--red); }
+    .part.you .easy { margin-top: auto; padding-top: 24px; font-family: var(--display); font-weight: 800; font-size: clamp(1.25rem, 1.1rem + 0.8vw, 1.625rem); line-height: 1.2; text-transform: uppercase; }
+    .part.you .easy span { color: var(--red); }
+    .meter { margin-top: 16px; display: grid; gap: 6px; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #6a6a6a; }
+    .meter .bar { height: 10px; border-radius: 99px; background: #eee; overflow: hidden; display: flex; }
+    .meter .bar i { display: block; height: 100%; }
+    .meter .ends { display: flex; justify-content: space-between; }
+
+    /* Teams */
+    .teams { margin-top: 40px; display: grid; gap: 32px; grid-template-columns: minmax(0, 1fr); align-items: center; }
+    .teams .lead { font-size: 1.0625rem; line-height: 1.65; color: #e2e2e2; margin-bottom: 16px; }
+    .people { display: grid; gap: 12px; }
+    .person { display: grid; grid-template-columns: 3rem minmax(0, 1fr); gap: 14px; align-items: center; padding: 14px 16px; border: 1px solid var(--border); border-radius: 14px; background: rgba(17, 17, 17, 0.7); }
+    .person .ic { width: 3rem; height: 3rem; border-radius: 12px; display: grid; place-items: center; background: rgba(200, 0, 27, 0.18); border: 1px solid rgba(255, 77, 99, 0.4); }
+    .person .ic svg { width: 22px; height: 22px; color: var(--red-hot); }
+    .person b { display: block; font-family: var(--display); font-weight: 800; text-transform: uppercase; letter-spacing: 0.03em; font-size: 1rem; line-height: 1.3; }
+    .person span.n { color: var(--muted); font-size: 0.9375rem; }
+
+    /* FAQ */
+    .faq-list { display: grid; gap: 12px; margin-top: 40px; }
+    .faq-item { overflow: hidden; border: 1px solid var(--border); border-radius: 16px; background: var(--surface); transition: border-color 0.2s; }
+    .faq-item.open { border-color: rgba(255, 77, 99, 0.45); }
+    .faq-q { display: flex; align-items: center; gap: 16px; width: 100%; padding: 18px 20px; text-align: left; cursor: pointer; background: none; border: 0; color: inherit; font: inherit; }
+    .faq-q:hover { background: rgba(255, 255, 255, 0.04); }
+    .faq-n { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.14em; color: var(--red-hot); }
+    .faq-t { flex: 1; min-width: 0; font-weight: 700; font-size: 1.0625rem; line-height: 1.35; }
+    .faq-i { display: grid; place-items: center; flex: none; width: 32px; height: 32px; border: 1px solid var(--border); border-radius: 50%; color: var(--red-hot); transition: transform 0.25s; }
+    .faq-i svg { width: 16px; height: 16px; }
+    .faq-item.open .faq-i { transform: rotate(45deg); }
+    .faq-a { display: grid; grid-template-rows: 0fr; visibility: hidden; transition: grid-template-rows 0.3s ease, visibility 0.3s; }
+    .faq-item.open .faq-a { grid-template-rows: 1fr; visibility: visible; }
+    .faq-a > div { overflow: hidden; }
+    .faq-a .in { padding: 0 20px 20px; }
+    .faq-a p { margin-top: 4px; color: #bdbdbd; font-size: 1rem; line-height: 1.65; }
+    .faq-a .mediabox { margin-bottom: 12px; }
+
+    /* Qualify quiz: same cards, borders, type, and red pill buttons as the rest of the page */
+    .quiz { margin: 40px auto 0; max-width: 36rem; background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 24px 20px; box-shadow: var(--shadow); }
+    .quiz.wide { max-width: 56rem; }
+    .qlabel { font-size: 0.75rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.14em; margin-bottom: 10px; }
+    .segs { display: flex; gap: 6px; margin-bottom: 24px; }
+    .seg { height: 4px; flex: 1; border-radius: 99px; background: var(--border); transition: background-color 0.2s; }
+    .seg.filled { background: var(--red); }
+    .quiz h3 { font-size: 1.25rem; line-height: 1.3; font-weight: 800; margin: 0 0 18px; text-wrap: pretty; }
+    .opts { display: grid; gap: 10px; }
+    .opt-btn { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; text-align: left; padding: 15px 16px; border-radius: 12px; border: 1px solid var(--border); background: #161616; color: #fff; font: 600 1rem/1.3 var(--body); cursor: pointer; transition: border-color 0.15s, background 0.15s; }
+    .opt-btn:hover { border-color: rgba(255, 77, 99, 0.6); }
+    .opt-btn.selected { background: var(--red); border-color: var(--red); }
+    .opt-btn svg { flex: none; color: var(--red-hot); }
+    .opt-btn.selected svg { color: #fff; }
+    .step-panel { display: none; }
+    .step-panel.active { display: block; }
+    .fields { display: grid; gap: 14px; }
+    .grid-2 { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+    .field label { display: block; font-size: 0.875rem; font-weight: 600; color: #d6d6d6; }
+    .field input { width: 100%; padding: 13px 14px; border-radius: 10px; border: 1px solid var(--border); background: var(--bg); color: #fff; font: 1rem var(--body); margin-top: 6px; }
+    .field input:focus { border-color: var(--red-hot); outline: none; }
+    .navrow { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 24px; }
+    .linkbtn { background: none; border: none; color: var(--muted); font: 600 0.9375rem var(--body); cursor: pointer; padding: 8px 0; }
+    .linkbtn:hover { color: #fff; }
+    .done { text-align: center; padding: 4px 0; }
+    .done .ok { width: 56px; height: 56px; border-radius: 50%; background: var(--red); display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; }
+    .done .ok.no { background: transparent; border: 1.5px solid var(--border); }
+    .done h3 { margin-bottom: 8px; font-size: 1.375rem; }
+    .done p { color: #bdbdbd; margin: 0 auto 20px; max-width: 30rem; font-size: 1rem; line-height: 1.6; }
+    .meetings { border-radius: 14px; overflow: hidden; min-height: 140px; background: #fff; }
+    .done .alt { display: block; margin-top: 14px; color: var(--muted); font-size: 0.875rem; }
+    .done .cta { margin-bottom: 14px; }
+
+    /* Footer */
+    footer { padding: 48px 16px; text-align: center; color: rgba(255, 255, 255, 0.55); }
+    footer .logo { width: 200px; margin: 0 auto; opacity: 0.9; }
+    footer p { margin: 8px 0 0; font-size: 0.875rem; }
+    footer .legal { max-width: 48rem; margin: 22px auto 0; font-size: 0.75rem; line-height: 1.6; color: rgba(255, 255, 255, 0.5); }
+    footer a { text-decoration: underline; text-underline-offset: 3px; }
+
+    @media (min-width: 640px) {
+    .wrap { padding-inline: 24px; }
+    .top { padding-top: 18px; }
+    .logo { width: 200px; }
+    .cta { width: auto; padding: 18px 36px; font-size: 1.0625rem; }
+    .fbars li { --st: 7cqw; --k: 3.5cqw; padding-block: 15px 17px; }
+    .fb b { font-size: 1.0625rem; }
+    .fb-d { font-size: 0.9375rem; }
+    .tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    .tile { flex-direction: column-reverse; justify-content: center; text-align: center; gap: 6px; padding: 14px 8px; }
+    .tile .val { font-size: 1.25rem; }
+    .case { padding: 16px; }
+    .stage { padding: 24px 24px 28px; }
+    .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .quiz { padding: 32px 30px; }
+    .part { padding: 34px 32px; }
+    .sec { padding-block: 80px; }
+    }
+    @media (min-width: 640px) {
+    .cases { max-width: 60rem; margin-inline: auto; gap: 28px; }
+    .mrow { --H: calc((100cqw - 16px) * 0.4273); grid-template-columns: calc(var(--H) * 1.7778) calc(var(--H) * 0.5625); justify-content: center; align-items: start; }
+    .mrow.solo { grid-template-columns: minmax(0, 40rem); }
+    .mfig.ad { width: auto; margin: 0; }
+    }
+    @media (min-width: 900px) {
+    .case-body { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 8px 36px; align-items: end; padding: 4px 10px 10px; }
+    .case .tiles { grid-template-columns: minmax(0, 1fr); margin-top: 0; padding-top: 0; }
+    .case .tile { flex-direction: row; justify-content: space-between; text-align: left; gap: 12px; padding: 12px 16px; }
+    .case .tile .val { font-size: 1.375rem; }
+    .stage { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; padding: 32px 40px; }
+    .stage.flip .sk { order: 2; }
+    .parts { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); }
+    .teams { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; }
+    }
+    @media (min-width: 1280px) {
+    .tile .val { font-size: 1.5rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation: none !important; transition-duration: 0.01ms !important; transition-delay: 0s !important; }
+    }
+    </style>
+{% endblock %}
+
+{% block body %}
+    <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=28709872055349414&ev=PageView&noscript=1"></noscript>
+
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="fs-logo" viewBox="0 0 1470 327"><path fill="currentColor" fill-rule="evenodd" d="M852.5 160.9C836.2 159.1 814.7 151.9 806.7 145.7L805 144.3 L808.6 136.4C810.6 132 812.3 128.4 812.4 128.3C812.5 128.2 816 129.8 820.1 132C836.3 140.5 853.3 144.4 873.5 144.3C887.9 144.2 897 142.6 904.9 138.5C918.7 131.6 919.3 117.2 906.2 110.5C901.7 108.3 895.7 107.4 867.1 105C834.1 102.2 822.5 99.7 814.3 93.4C806.2 87.3 803.4 72.1 808.4 61.4C812.8 51.8 823.2 44.5 838 40.3L844.5 38.5 L866 38.5L887.5 38.5 L896.3 40.8C905.5 43.1 917.3 47.6 922.7 50.9L925.8 52.9 L921.8 60.4C919.7 64.6 917.7 68 917.5 68C917.3 68 914.2 66.7 910.6 65C876 49.5 827.2 52.6 826.7 70.3C826.4 80.7 834.9 84.1 867.1 86.5C899.3 88.8 907.1 90.2 918.5 95.4C934.9 103 941.4 120 934.1 136.5C925.6 155.8 893.4 165.4 852.5 160.9ZM6.7 158.4C6.3 158 6 142 6 122.8L6 88 L50.5 88L95 88 L95 96.5L95 105 L60.5 105L26 105 L25.8 131.8L25.5 158.5 L16.5 158.8C11.5 158.9 7.1 158.8 6.7 158.4ZM178 158.5C178 158.2 183.2 148.1 189.6 136L201.2 114 L241.9 113.8L282.7 113.5 L268.1 85.8C260.1 70.5 253.2 58 252.9 58C252.6 58 247.4 67.2 241.4 78.5L230.5 99 L220.2 99C214.6 99 210 98.7 210 98.3C210 97.9 216.9 84.6 225.2 68.8L240.5 40 L252.9 40.2L265.2 40.5 L295.8 98C312.5 129.6 326.5 156.3 326.8 157.3L327.3 159.1 L316.9 158.8L306.5 158.5 L299.5 145.2L292.5 132 L252.6 132.2L212.8 132.5 L205.8 145.8L198.8 159 L188.4 159C182.7 159 178 158.8 178 158.5ZM380 99.5L380 39.9 L389.8 40.2L399.5 40.5 L399.5 99.5L399.5 158.5 L389.8 158.8L380 159.1 L380 99.5ZM452 99.5L452 40 L461.5 40L471 40 L471 90.5L471 141 L503.5 141L536.1 141 L535.8 149.8L535.5 158.5 L493.8 158.8L452 159 L452 99.5ZM987 158.1C987 157.6 992.1 147.6 998.3 135.9L1009.6 114.5 L1050.3 114.2C1072.7 114.1 1091 113.6 1091 113.2C1090.9 111.7 1062.3 58.8 1061.5 58.7C1061.1 58.6 1055.9 67.5 1050.1 78.5L1039.4 98.5 L1028.6 98.8L1017.9 99.1 L1018.8 97.3C1019.3 96.3 1026.4 83 1034.4 67.7L1049.2 40 L1061.4 40L1073.6 40 L1104.8 98.9C1122 131.2 1136 158 1136 158.4C1136 158.7 1131.3 159 1125.5 159L1115.1 159 L1108.3 145.8L1101.5 132.5 L1061.5 132.2L1021.5 132 L1016.3 142.2C1013.4 147.9 1010.1 154 1009 155.8L1007 159 L997 159C991.5 159 987 158.6 987 158.1ZM1189 123.5L1189 88 L1233.5 88L1278 88 L1278 96.5L1278 105 L1243.2 105.2L1208.5 105.5 L1208.2 132.2L1208 159 L1198.5 159L1189 159 L1189 123.5ZM1360.7 158.3C1360.3 158 1360 153.9 1360 149.3L1360 141 L1412 141L1464.1 141 L1463.8 149.8L1463.5 158.5 L1412.4 158.8C1384.3 158.9 1361 158.7 1360.7 158.3ZM1360 82.5L1360 40 L1412 40L1464.1 40 L1463.8 48.8L1463.5 57.5 L1421.8 57.8L1380 58 L1380 73L1380 88 L1422 88L1464 88 L1464 97L1464 106 L1422 106L1380 106 L1380 115.5L1380 125 L1370 125L1360 125 L1360 82.5ZM6.7 72.4C6.3 72 6 64.5 6 55.8L6 40 L66 40L126.1 40 L125.8 48.8L125.5 57.5 L75.8 57.8L26.1 58 L25.8 65.3L25.5 72.5 L16.5 72.8C11.5 72.9 7.1 72.8 6.7 72.4ZM1189 56.5L1189 40 L1248.5 40L1308 40 L1308 49L1308 58 L1258 58L1208 58 L1208 65.5L1208 73 L1198.5 73L1189 73 L1189 56.5Z"/><path fill="#c8001b" fill-rule="evenodd" d="M530 303.1C530 293.1 530.2 285 530.5 285C530.8 285 534.9 287.9 539.7 291.5C544.4 295.1 548.7 298 549.2 298C549.7 298 553.6 295.4 557.8 292.2C562 289 566.1 286 566.8 285.6C567.7 285 568 288.8 568 302.9L568 321 L564.5 321L561 321 L561 310.5C561 304.7 560.7 300 560.4 300C560 300 557.5 301.6 554.9 303.5C552.2 305.4 549.7 307 549.2 307C548.8 307 546.3 305.4 543.6 303.5C540.9 301.6 538.3 300 537.8 300C537.3 300 537 304.6 537.1 310.2L537.3 320.5 L533.6 320.8L530 321.1 L530 303.1ZM646 303L646 285 L655.5 285L665 285 L665 288L665 291 L660.2 291.1C657.6 291.2 655.2 291.2 654.8 291.1C654.3 291.1 654 292.6 654 294.5L654 298 L660.5 298L667 298 L667 301.5L667 305 L660.5 305L654 305 L654 309.5L654 314 L661.6 314L669.1 314 L668.8 317.2L668.5 320.5 L657.2 320.8L646 321.1 L646 303ZM740 303.1L740 285 L749.5 285C759.8 285 764.3 286.4 768.7 291.2C775.8 298.8 773.9 311.7 764.8 317.7L760.7 320.5 L750.4 320.8L740 321.2 L740 303.1ZM835 303L835 285 L838.5 285L842 285 L842 303L842 321 L838.5 321L835 321 L835 303ZM911.2 303C916.3 293.1 920.7 285 921 285C921.3 285 925.7 293.1 930.8 303L940.1 321 L936 321L932 321 L930.8 318.5L929.7 316 L920.8 316L912 316 L910.8 318.5L909.7 321 L905.8 321L901.9 321 L911.2 303ZM759.8 312.6C763.3 310.8 765.4 306.9 765.3 302.6C765.1 295.6 760.9 291.9 752.8 291.7L747.5 291.5 L747.2 302.8L746.9 314 L752 314C754.8 314 758.3 313.4 759.8 312.6ZM923.5 304C922.1 301.2 920.7 299 920.4 299C920 299 916 307.6 916 308.6C916 308.8 918.3 309 921 309L926 309 L923.5 304ZM6 212.5L6 210 L735 210L1464 210 L1464 212.5L1464 215 L735 215L6 215 L6 212.5ZM616.9 189L605.3 188.5 L656.9 99.9C685.3 51.2 709.2 10.3 710.1 8.9L711.7 6.5 L723.9 6.8C733.2 7 735.9 7.4 735.2 8.3C734.7 9 711 49.5 682.5 98.5C654.1 147.5 630.3 187.9 629.6 188.5C628.9 189.1 624 189.3 616.9 189Z"/></symbol></svg>
+
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+        <!-- A little wobble so the line art looks drawn by hand -->
+        <filter id="rough" x="-5%" y="-5%" width="110%" height="110%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="3" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="3.5" xChannelSelector="R" yChannelSelector="G"/>
+        </filter>
+    </defs>
+    </svg>
+
+    <details class="tbar" id="tbar" hidden>
+    <summary id="tbar-sum">Template mode</summary>
+    <ul id="tbar-list"></ul>
+    </details>
+
+    <header class="top">
+    <a class="logo" href="#" aria-label="FailSafe Media"><svg viewBox="0 0 1470 327" aria-hidden="true" focusable="false"><use href="#fs-logo"/></svg></a>
+    </header>
+
+    <main>
+    <section class="hero wrap w-6xl">
+        <h1 id="h1"></h1>
+        <p class="sub" id="hero-sub"></p>
+        <div class="hero-video" id="hero-video" hidden></div>
+        <ol class="fbars" id="fbars" aria-label="The FailSafe funnel, step by step"></ol>
+        <div class="cta-row"><a href="#qualify" class="cta" data-cta></a><a href="#faq-sec" class="faq-link" data-faq-link>Have questions? See the FAQ <span aria-hidden="true">↓</span></a></div>
+    </section>
+
+    <section class="sec line" id="work">
+        <div class="wrap w-6xl">
+        <div class="head">
+            <span class="eyebrow" id="work-eyebrow"></span>
+            <h2 class="section-title" id="work-title"></h2>
+            <p class="section-sub" id="work-sub"></p>
+        </div>
+        <div class="cases" id="cases"></div>
+        <div class="cta-row" style="margin-top:44px"><a href="#qualify" class="cta" data-cta></a><a href="#faq-sec" class="faq-link" data-faq-link>Have questions? See the FAQ <span aria-hidden="true">↓</span></a></div>
+        </div>
+    </section>
+
+    <section class="sec line" id="how">
+        <div class="wrap w-6xl">
+        <div class="head">
+            <span class="eyebrow" id="how-eyebrow"></span>
+            <h2 class="section-title" id="how-title"></h2>
+            <p class="section-sub" id="how-sub"></p>
+        </div>
+        <div class="stages" id="stages"></div>
+        </div>
+    </section>
+
+    <section class="sec line" id="parts-sec">
+        <div class="wrap w-6xl">
+        <div class="head">
+            <span class="eyebrow" id="parts-eyebrow"></span>
+            <h2 class="section-title" id="parts-title"></h2>
+        </div>
+        <div class="parts" id="parts"></div>
+        <div class="cta-row" style="margin-top:44px"><a href="#qualify" class="cta" data-cta></a><a href="#faq-sec" class="faq-link" data-faq-link>Have questions? See the FAQ <span aria-hidden="true">↓</span></a></div>
+        </div>
+    </section>
+
+    <section class="sec line" id="teams-sec">
+        <div class="wrap w-6xl">
+        <div class="head">
+            <span class="eyebrow" id="teams-eyebrow"></span>
+            <h2 class="section-title" id="teams-title"></h2>
+        </div>
+        <div class="teams" id="teams"></div>
+        </div>
+    </section>
+
+    <section class="sec line" id="faq-sec">
+        <div class="wrap w-3xl">
+        <div class="head">
+            <span class="eyebrow">FAQ</span>
+            <h2 class="section-title" id="faq-title"></h2>
+            <p class="section-sub" id="faq-sub"></p>
+        </div>
+        <div class="faq-list" id="faq"></div>
+        </div>
+    </section>
+
+    <section class="sec line wrap w-6xl" id="qualify" style="scroll-margin-top:12px">
+        <div class="head">
+        <span class="eyebrow" id="q-eyebrow"></span>
+        <h2 class="section-title" id="q-title"></h2>
+        <p class="section-sub" id="q-lead"></p>
+        </div>
+        <div class="quiz" id="quiz"></div>
+    </section>
+    </main>
+
+    <footer>
+    <a class="logo" href="#" aria-label="FailSafe Media, back to top"><svg viewBox="0 0 1470 327" aria-hidden="true" focusable="false"><use href="#fs-logo"/></svg></a>
+    <p>&copy; <span id="yr">2026</span> Fail/Safe Media. 168 S. River Road, Bedford, NH 03110.</p>
+    <p><a id="privacy" href="#" target="_blank" rel="noopener noreferrer">Privacy Policy</a></p>
+    <p class="legal">This site is not part of Facebook, Meta, Google, YouTube, or LinkedIn, and none of them endorse it. Facebook and Meta are trademarks of Meta Platforms, Inc. Google and YouTube are trademarks of Google LLC. LinkedIn is a trademark of LinkedIn Corporation. Results shown are real client results and are not typical. Your results depend on your market, your offer, and how fast you follow up with leads.</p>
+    </footer>
+
+    <script>
+    /* =====================================================================
+    CONFIG: everything you need to swap lives here.
+    Empty values show a marked placeholder in template mode and are left out
+    when templateMode is false.
+    ===================================================================== */
+    const CONFIG = {
+    templateMode: false,
+
+    // Turn whole sections off here if the page feels too long.
+    show: { work: true, how: true, parts: true, teams: true, faq: true },
+
+    // Meta Pixel. The base code and PageView live in <head>; keep this ID the same as the one there.
+    pixelId: "28709872055349414",
+    privacyUrl: "",
+
+    cta: "See If You Qualify →",
+
+    // Headline pieces: plain text, hl (red slanted block), em (italic).
+    headline: [
+        { text: "We Turn Content Into " }, { em: "Booked Jobs" }, { text: " For " }, { hl: "NH Service Businesses" }
+    ],
+    heroSub: "A full funnel, done for you. We plan it, film it, run it, and catch every lead, so your team can close.",
+
+    // The VSL sits under the headline and subtitle, above the funnel graphic. Paste the Vimeo link in url.
+    heroVideo: { url: "https://vimeo.com/1252096933/d62f0132ec" },
+
+    // true: show a marked "video goes here" box wherever the VSL or an FAQ video is still empty,
+    // so you can see the spacing. Set to false to hide empty video spots before you share.
+    videoSlots: true,
+
+    // The funnel overview in the hero. Top to bottom.
+    funnel: [
+        { t: "Strategy + Setup", d: "Health check, roadmap, CRM and automations first" },
+        { t: "Top Of Funnel Ads", d: "On the platforms that fit your business" },
+        { t: "Fast Follow-Up", d: "Every lead goes to your team and our tracker" },
+        { t: "Trust Content", d: "Organic content that makes you the go-to name" },
+        { t: "Close The Loop", d: "VSL, landing page, call setters, nurture" },
+        { t: "Booked Jobs", d: "On your calendar", end: true }
+    ],
+
+    // Case studies. Exeter Paint goes first. All four videos show at the same size.
+    // Any Vimeo, Loom, or mp4 link works in video.url. quote: a short line from the video (optional).
+    cases: [
+        {
+        id: "exeter", featured: true, name: "Exeter Paint", owner: "Chris, owner", tags: ["Remodeling", "Meta Ads"],
+        video: { url: "https://vimeo.com/1236907928" }, title: "Exeter Paint - Case Study",
+        ad: { url: "https://vimeo.com/1237030785" }, adTitle: "Exeter Paint Ad",
+        story: "Chris owns Exeter Paint. In the first month, his ads brought in 20 leads. He closed 3 to 4 of them. One of our best results, not a typical one.",
+        tiles: [
+            { label: "Ad Spend", to: 2500, prefix: "$" },
+            { label: "Revenue Collected", to: 175000, prefix: "$", hot: true },
+            { label: "Return", to: 70, suffix: "x" }
+        ],
+        quote: "",
+        takeaway: "The ads brought the leads. The system worked them until they closed. $2,500 in, $175,000 collected."
+        },
+        {
+        id: "elemental", name: "Elemental HVAC", owner: "Scott, owner", tags: ["HVAC", "Meta Ads"],
+        video: { url: "https://vimeo.com/1236907927" }, title: "How We Helped Scott Grow His Entire Business",
+        ad: { url: "https://vimeo.com/1237030744" }, adTitle: "Elemental HVAC Ad Example",
+        story: "Scott was running Elemental HVAC on his own. In one year, he went from solo to 3 trucks and a team of 5.",
+        tiles: [ { label: "Started", value: "Solo" }, { label: "Now", value: "3 Trucks", hot: true }, { label: "Team", value: "5 People" } ],
+        quote: "",
+        takeaway: "More booked jobs let Scott hire. In one year he went from solo to 3 trucks and a team of 5."
+        },
+        {
+        id: "endurance", name: "Endurance Strategies Consulting", owner: "Craig Favara", tags: ["Consulting", "LinkedIn", "Organic Content"],
+        video: { url: "https://vimeo.com/1236907926" }, title: "LinkedIn Testimonial - Endurance Consulting",
+        ad: { url: "https://vimeo.com/1237030745" }, adTitle: "Endurance Consulting Video Example",
+        story: "We run LinkedIn outreach and make monthly video content for Craig. In the first 6 months, the CPAs he met through that work became referral partners. They added millions to his pipeline.",
+        tiles: [ { label: "Time To Result", value: "6 Months" }, { label: "Added To Pipeline", value: "Millions", hot: true }, { label: "Referral Partners", value: "CPAs" } ],
+        quote: "I already know that the ROI has paid for the cost many times over."
+        },
+        {
+        id: "ipcnh", name: "Innovative Psychiatry Center Of New Hampshire", owner: "Hope, IPCNH", tags: ["Healthcare", "Meta Ads"],
+        video: { url: "https://vimeo.com/1236907929" }, title: "IPCNH Testimonial",
+        ad: { url: "https://vimeo.com/1237031094" }, adTitle: "IPCNH Ad Example",
+        story: "We started with Meta ads for their 2 interventional services. Leads came in right away and they were ROI positive in 3 weeks. They still are. Since then they added a new service and more providers at both locations. Now we also make organic content that builds trust.",
+        tiles: [ { label: "To Positive ROI", value: "3 Weeks", hot: true }, { label: "New Service", value: "+1" }, { label: "More Providers", value: "2 Sites" } ],
+        quote: "We hit the ROI within three weeks, and that's been consistent."
+        }
+    ],
+
+    work: { eyebrow: "Our Work", title: "Real Owners. Real Results.", sub: "Hear it from the people we work with. Their words, not ours." },
+
+    how: {
+        eyebrow: "The Full Funnel",
+        title: "One System. Top To Bottom. Done For You.",
+        sub: "Most agencies sell you one piece. We build the whole funnel and run it, so content turns into booked jobs."
+    },
+    // scene: roadmap, ads, follow, content, loop. owners: us, you.
+    stages: [
+        {
+        scene: "roadmap", owners: ["us"],
+        t: "We Check Your Business Health First",
+        d: "Before we run a single ad, we look at where you are and where you want to be. Then we map the road to get there.",
+        items: ["A strategic roadmap to your dream state", "Your CRM, automations, and accounts set up first", "No ads until the machine is ready to catch leads"]
+        },
+        {
+        scene: "ads", owners: ["us"],
+        t: "We Create And Run Your Ads",
+        d: "Top of funnel ads that get you in front of the right people. The platform depends on what your business needs.",
+        items: ["Written, filmed, and edited by our team", "Run and tuned by our media buyers", "We test versions, read the numbers, and keep what works"]
+        },
+        {
+        scene: "follow", owners: ["us", "you"],
+        t: "Every Lead Gets A Fast Call",
+        d: "New leads go straight to your sales team and our lead tracker. Your person calls them back in under a minute during business hours. After hours, automations catch them.",
+        items: ["Leads land with your team and in our tracker", "Under 1 minute response during business hours", "Every conversation tracked until it closes"],
+        upgrade: "In the full FailSafe System, we install call setters who book the appointments for you."
+        },
+        {
+        scene: "content", owners: ["us"],
+        t: "Content That Builds Trust",
+        d: "Middle of funnel organic content builds your brand with new people. It makes you the leader people in your trade look up to.",
+        items: ["Organic content made for your audience", "Builds trust before the first call", "Positions you as the go-to name"]
+        },
+        {
+        scene: "loop", owners: ["us"],
+        t: "We Finish The Bottom Of The Funnel",
+        d: "If you need it, we close the gaps that lose deals at the end.",
+        items: ["VSL and landing pages", "Call setters", "Nurture content that keeps leads warm"]
+        }
+    ],
+
+    parts: {
+        eyebrow: "Who Does What",
+        title: "We Do The Heavy Lifting. You Answer The Phone.",
+        ours: [
+        "Check your business health and map the road to where you want to be",
+        "Set up your CRM, automations, and accounts before anything runs",
+        "Create and run your ads on the platforms that fit you",
+        "Send every lead to your team and to our lead tracker",
+        "Make organic content that builds trust",
+        "Build the bottom of the funnel when you need it: VSL, landing page, nurture",
+        "In the full FailSafe System, install call setters who book for you"
+        ],
+        yours: [
+        { t: "Call new leads fast", d: "Under 1 minute during business hours. After hours, our automations catch them." },
+        { t: "Keep following up", d: "Log each conversation in the tracker." }
+        ]
+    },
+
+    teams: {
+        eyebrow: "Who You Work With",
+        title: "Three Teams. One Roof.",
+        lead: "FailSafe Media brought a paid ads agency, an organic content team, and a video production company together in Bedford, NH. So the people who plan your ads also write them, shoot them, and track them.",
+        people: [
+        { role: "Paid Ads + Strategy", name: "Ben Pollack, Chief Strategist", icon: "target" },
+        { role: "Content", name: "Cam Babine, Creative Director", icon: "spark" },
+        { role: "Production", name: "Andrew Spieler, CEO", icon: "camera" }
+        ]
+    },
+
+    faq: { title: "Got Questions? Good.", sub: "Tap a question for the straight answer." },
+    faqs: [
+        {
+        q: "I've tried Facebook ads before and they didn't work.",
+        a: "Most failed ad accounts break in one of three places: the offer, the message, or how fast a lead gets a call back. We find which one broke for you first. Then we fix it before you spend another dollar.",
+        video: { url: "https://vimeo.com/1252097008/3edf83b4f3" }
+        },
+        {
+        q: "How do I know this will work for my business?",
+        a: "We work with service businesses where one new customer is worth a lot of ad spend. On the call, we look at your numbers together. If they do not add up, we will tell you.",
+        video: { url: "https://vimeo.com/1252097012/77e39ac0c7" }
+        },
+        {
+        q: "I don't have time to manage this. I'm already slammed.",
+        a: "You do not build the ads, run the ads, or make the content. We do. Your part is small: call new leads fast and keep the tracker up to date.",
+        video: { url: "https://vimeo.com/1252097005/43d187d771" }
+        },
+        {
+        q: "How long before I see results?",
+        a: "Some clients book jobs in the first month. Exeter Paint collected $175,000 from $2,500 in ad spend in month one. That is one of our best, and it is not the average, but it shows what the system can do.",
+        video: { url: "https://vimeo.com/1252096930/13a66693f0" }
+        },
+        {
+        q: "What if the leads don't convert? Is that on you or me?",
+        a: "We both have a job. We bring the leads, run the follow-up system, and track every lead in one place. Your team calls new leads fast and updates the tracker. Because everything is tracked, we can see where a deal stalls and fix it.",
+        video: { url: "https://vimeo.com/1252096929/4cafe3cb11" }
+        },
+        {
+        q: "How is this different from what other agencies do?",
+        a: "Most agencies run ads and send a report. We build the whole funnel: the strategy, the setup, the ads, the content, and the system that makes sure every lead gets a fast call. One team, under one roof.",
+        video: { url: "https://vimeo.com/1252096932/f2203aec19" }
+        }
+    ],
+
+    // Qualify quiz. Questions and HubSpot fields match the earlier funnel page exactly.
+    quiz: {
+        eyebrow: "Quick Quiz",
+        title: "See If You Qualify Below!",
+        lead: "A few quick questions, then book a call with Ben.",
+        minRevenueFail: "Less than $30k",
+        hubspotPortalId: "50955782",
+        hubspotFormGuid: "8aad257f-483d-452a-b25a-3970dec60d09",
+        zapierUrl: "https://hooks.zapier.com/hooks/catch/20152757/4mom075/",
+        meetingsUrl: "https://meetings.hubspot.com/ben-pollack",
+        fallbackUrl: "https://failsafe.media"
+    }
+    };
+
+    /* =====================================================================
+    Page code. You should not need to edit below this line.
+    ===================================================================== */
+    (function () {
+    const $ = (s, r) => (r || document).querySelector(s);
+    const h = (tag, props, ...kids) => {
+        const e = document.createElement(tag);
+        for (const [k, v] of Object.entries(props || {})) {
+        if (v == null || v === false) continue;
+        if (k === "class") e.className = v;
+        else if (k === "html") e.innerHTML = v;
+        else if (k.startsWith("on")) e.addEventListener(k.slice(2), v);
+        else e.setAttribute(k, v === true ? "" : v);
+        }
+        for (const k of kids.flat()) if (k != null) e.append(k.nodeType ? k : document.createTextNode(k));
+        return e;
+    };
+    const ICO = {
+        target: '<circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/>',
+        spark: '<path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>',
+        camera: '<rect x="2" y="6" width="14" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 10l6-3v10l-6-3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>',
+        plus: '<path d="M5 12h14M12 5v14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>'
+    };
+    const icon = (k) => '<svg viewBox="0 0 24 24" aria-hidden="true">' + ICO[k] + "</svg>";
+    const ARROW = '<svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7H12M12 7L7.5 2.5M12 7L7.5 11.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    const missing = [];
+    const T = CONFIG.templateMode;
+    const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const setText = (id, txt) => { const e = document.getElementById(id); if (e) e.textContent = txt || ""; };
+    const sectionOff = (id) => { const e = document.getElementById(id); if (e) e.hidden = true; };
+
+    /* Reveal on scroll. Skipped for reduced motion and old browsers, so everything just shows. */
+    const anim = !reduce && "IntersectionObserver" in window;
+    if (anim) document.documentElement.classList.add("anim");
+    const io = anim ? new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: 0.15, rootMargin: "0px 0px -4% 0px" }) : null;
+    const reveal = (el, delay) => { el.classList.add("reveal"); if (delay) el.style.setProperty("--d", delay + "s"); if (io) io.observe(el); return el; };
+
+    /* Turn a pasted link into something playable: Loom, Vimeo, or a direct mp4. */
+    function resolveVideo(v, o) {
+        o = Object.assign({ autoplay: false, muted: false, loop: false, bare: false }, o);
+        if (!v) return null;
+        if (typeof v === "string") v = { url: v };
+        let loomId = v.loomId, vimeoId = v.vimeoId, hash = v.hash, mp4 = v.mp4;
+        const url = (v.url || "").trim();
+        if (url) {
+        let m;
+        if ((m = url.match(/loom\.com\/(?:share|embed)\/([A-Za-z0-9]+)/))) loomId = m[1];
+        else if ((m = url.match(/vimeo\.com\/(?:video\/)?(\d+)(?:\/([A-Za-z0-9]+))?/))) {
+            vimeoId = m[1]; if (m[2]) hash = m[2];
+            const hm = url.match(/[?&]h=([A-Za-z0-9]+)/); if (hm) hash = hm[1];
+        } else if (/\.(mp4|webm|mov)(\?|$)/i.test(url)) mp4 = url;
+        }
+        if (loomId) {
+        const q = new URLSearchParams({ hide_owner: "true", hide_share: "true", hide_title: "true", hideEmbedTopBar: "true" });
+        if (o.autoplay) q.set("autoplay", "true");
+        if (o.muted) q.set("muted", "true");
+        return { kind: "iframe", src: "https://www.loom.com/embed/" + loomId + "?" + q };
+        }
+        if (vimeoId) {
+        const q = new URLSearchParams({ autoplay: o.autoplay ? 1 : 0, badge: 0, autopause: 0 });
+        if (o.muted) q.set("muted", 1);
+        if (o.loop) q.set("loop", 1);
+        if (o.autoplay) q.set("playsinline", 1);
+        if (o.autoplay && o.muted && !o.bare) q.set("unmute_button", 0);
+        if (o.bare) { q.set("background", 1); q.set("autoplay", 1); q.set("muted", 1); q.set("loop", 1); q.set("playsinline", 1); q.set("title", 0); q.set("byline", 0); q.set("portrait", 0); }
+        if (hash) q.set("h", hash);
+        return { kind: "iframe", src: "https://player.vimeo.com/video/" + vimeoId + "?" + q };
+        }
+        if (mp4) return { kind: "video", src: mp4, poster: v.poster || null };
+        return null;
+    }
+    const hasVideo = (v) => !!resolveVideo(v);
+    const IFRAME_ALLOW = "autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share";
+    function media(v, opts) {
+        const o = Object.assign({ autoplay: false, muted: false, loop: false, title: "Video", lazy: true }, opts);
+        const box = h("div", { class: "mediabox", style: "padding-top:56.25%" });
+        const r = resolveVideo(v, o);
+        if (r && r.kind === "iframe") { const fr = h("iframe", { class: "fill", src: r.src, title: o.title, allow: IFRAME_ALLOW, allowfullscreen: true, referrerpolicy: "strict-origin-when-cross-origin", frameborder: "0", loading: o.lazy ? "lazy" : null }); box.append(fr); watchVideo(fr, o.title); }
+        else if (r) { const vid = h("video", { class: "fill", src: r.src, poster: r.poster, controls: true, playsinline: true, autoplay: o.autoplay, muted: o.muted, loop: o.loop, preload: "metadata" }); if (o.muted) vid.muted = true; box.append(vid); }
+        else box.append(h("div", { class: "slot" }, o.title + ": paste a Loom, Vimeo, or mp4 link in CONFIG"));
+        return box;
+    }
+
+    /* A marked empty video spot, same size as the real player, so the spacing is true to life. */
+    function slotBox(label, note) {
+        return h("div", { class: "mediabox", style: "padding-top:56.25%" },
+        h("div", { class: "slot vs" }, h("span", { class: "vs-play" }, "\u25B6"), h("strong", {}, label), h("span", {}, note)));
+    }
+
+    /* The ad we ran: a vertical, muted, looping clip with no player controls, no title and no sound. */
+    function adBox(v, title) {
+        const box = h("div", { class: "mediabox phone", style: "padding-top:177.78%" });
+        const r = resolveVideo(v, { bare: true });
+        if (r && r.kind === "iframe") box.append(h("iframe", { class: "fill adframe", src: r.src, title: title, allow: IFRAME_ALLOW, tabindex: "-1", referrerpolicy: "strict-origin-when-cross-origin", frameborder: "0", loading: "lazy" }));
+        else box.append(h("div", { class: "slot" }, "Ad video: paste a Vimeo link in CONFIG"));
+        return box;
+    }
+
+    /* Counts from 0 to the final number once the tile is 60 percent on screen, over COUNT_SECONDS. */
+    const COUNT_SECONDS = 3;
+    function countUp(el, to, prefix, suffix) {
+        const fmt = (n) => (prefix || "") + Math.round(n).toLocaleString("en-US") + (suffix || "");
+        if (reduce || !("IntersectionObserver" in window)) { el.textContent = fmt(to); return; }
+        el.textContent = fmt(0);
+        const cio = new IntersectionObserver((entries) => {
+        if (!entries.some((e) => e.isIntersecting)) return;
+        cio.disconnect();
+        setTimeout(() => {
+            const t0 = performance.now(), dur = COUNT_SECONDS * 1000;
+            const step = (t) => {
+            const p = Math.min(1, (t - t0) / dur), e = 1 - (1 - p) * (1 - p);
+            el.textContent = fmt(to * e);
+            if (p < 1) requestAnimationFrame(step); else el.textContent = fmt(to);
+            };
+            requestAnimationFrame(step);
+        }, 300);
+        }, { threshold: 0.6 });
+        cio.observe(el);
+    }
+    const tilesEl = (tiles) => h("div", { class: "tiles" }, (tiles || []).map((t) => {
+        const val = h("span", { class: "val" + (t.hot ? " hot" : "") });
+        if (typeof t.to === "number") countUp(val, t.to, t.prefix, t.suffix); else val.textContent = t.value || "";
+        return h("div", { class: "tile" }, h("div", { class: "lab" }, t.label), val);
+    }));
+
+    /* ---------- Sketchbook scenes (inline SVG, drawn in black ink with red accents) ---------- */
+    const G = '<g filter="url(#rough)" fill="none" stroke="#0a0a0a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">';
+    const TXT = (x, y, s, anchor, cls) => '<text class="hand' + (cls ? " " + cls : "") + '" x="' + x + '" y="' + y + '" font-size="' + (s || 22) + '" text-anchor="' + (anchor || "middle") + '">';
+    const SCENES = {
+        /* 1. Strategy: a map from today to the dream state */
+        roadmap: { label: "Scene 01", vb: "0 0 400 250", title: "Sketch of a roadmap from today to a dream state", svg:
+        G + '<path class="fade" d="M58 196 C120 200 130 130 195 150 S285 190 318 100" stroke-dasharray="0.1 11" stroke-width="5"/>' +
+        '<path class="draw" d="M58 198 V148"/><path class="draw fade" d="M58 148 L90 159 L58 171 Z" fill="#c8001b" stroke="#c8001b"/>' +
+        '<circle class="draw" cx="125" cy="167" r="10" fill="#fff"/><path class="draw" d="M120 167 L124 171 L131 162"/>' +
+        '<circle class="draw" cx="195" cy="150" r="10" fill="#fff"/><path class="draw" d="M190 150 L194 154 L201 145"/>' +
+        '<circle class="draw" cx="268" cy="166" r="10" fill="#fff"/><path class="draw" d="M263 166 L267 170 L274 161"/>' +
+        '<circle class="draw" cx="332" cy="84" r="27"/><circle class="draw" cx="332" cy="84" r="16"/><circle class="fade" cx="332" cy="84" r="6" fill="#c8001b" stroke="#c8001b"/></g>' +
+        TXT(58, 230) + "Today</text>" + TXT(360, 40, 22, "end") + "Dream state</text>" },
+
+        /* 2. Ads: three versions, two teach us something, one wins */
+        ads: { label: "Scene 02", vb: "0 0 400 250", title: "Sketch of three ad versions, where the third one wins", svg:
+        G + [34, 154, 274].map((x, i) =>
+            '<rect class="draw" x="' + x + '" y="52" width="92" height="128" rx="8" fill="#fff"' + (i === 2 ? ' stroke-width="3.6"' : "") + "/>" +
+            '<rect x="' + (x + 10) + '" y="64" width="72" height="54" rx="4" fill="#ececec" stroke="none"/>' +
+            '<path d="M' + (x + 38) + ' 80 V102 L' + (x + 56) + ' 91 Z" fill="#0a0a0a" stroke="none"/>' +
+            '<path d="M' + (x + 10) + " 134 H" + (x + 82) + " M" + (x + 10) + " 148 H" + (x + 64) + '"/>' +
+            '<rect x="' + (x + 10) + '" y="160" width="72" height="12" rx="6" fill="#ececec" stroke="none"/>').join("") +
+        '<path class="draw" d="M40 58 L120 176 M120 58 L40 176" stroke="#c8001b" stroke-width="4"/>' +
+        '<path class="draw" d="M160 58 L240 176 M240 58 L160 176" stroke="#c8001b" stroke-width="4"/>' +
+        '<path class="draw" d="M130 116 H150 M144 110 L150 116 L144 122"/><path class="draw" d="M250 116 H270 M264 110 L270 116 L264 122"/>' +
+        '<circle class="fade" cx="366" cy="52" r="15" fill="#c8001b" stroke="#c8001b"/><path class="draw" d="M359 52 L364 57 L373 46" stroke="#fff" stroke-width="3.4"/></g>' +
+        TXT(80, 216) + "Try 1</text>" + TXT(200, 216) + "Try 2</text>" + TXT(320, 216, 22, "middle", "red") + "Try 3</text>" },
+
+        /* 3. Follow-up: a lead arrives, the clock says under a minute */
+        follow: { label: "Scene 03", vb: "0 0 400 250", title: "Sketch of a phone alert and a stopwatch showing under one minute", svg:
+        G + '<rect class="draw" x="52" y="44" width="88" height="150" rx="14" fill="#fff"/><path d="M84 56 H108"/>' +
+        '<rect class="fade" x="62" y="76" width="68" height="40" rx="8" fill="#c8001b" stroke="#c8001b"/><path d="M72 90 H112 M72 102 H98" stroke="#fff"/>' +
+        '<path d="M64 136 H118 M64 150 H100" stroke="#bdbdbd"/><path d="M88 184 H104"/>' +
+        '<path class="draw" d="M152 104 C170 72 192 72 212 100 M203 100 L212 101 L211 92"/>' +
+        '<circle class="draw" cx="292" cy="130" r="56" fill="#fff"/><rect class="draw" x="282" y="62" width="20" height="10" rx="3" fill="#fff"/><path class="draw" d="M326 80 L334 72"/>' +
+        '<path d="M292 82 V90 M340 130 H332 M292 178 V170 M244 130 H252"/>' +
+        '<path class="draw" d="M292 86 A44 44 0 0 1 330 108" stroke="#c8001b" stroke-width="8"/><path class="draw" d="M292 130 L324 111" stroke-width="3.4"/><circle cx="292" cy="130" r="4" fill="#0a0a0a"/></g>' +
+        TXT(96, 230) + "New lead</text>" + TXT(292, 230, 22, "middle", "red") + "under 1 min</text>" },
+
+        /* 4. Content: video, photo, and post */
+        content: { label: "Scene 04", vb: "0 0 400 250", title: "Sketch of a video, a photo, and a social post fanned out like polaroids", svg:
+        G + '<g transform="rotate(-10 108 130)"><rect class="draw" x="60" y="66" width="96" height="124" rx="6" fill="#fff"/><rect x="68" y="74" width="80" height="68" rx="3" fill="#ececec" stroke="none"/><path d="M98 92 V124 L124 108 Z" fill="#c8001b" stroke="#c8001b"/><path d="M68 156 H140 M68 168 H116"/></g>' +
+        '<g transform="rotate(10 292 130)"><rect class="draw" x="244" y="66" width="96" height="124" rx="6" fill="#fff"/><rect x="252" y="74" width="80" height="68" rx="3" fill="#ececec" stroke="none"/><path class="fade" d="M292 128 C270 112 272 92 284 92 C289 92 292 96 292 99 C292 96 295 92 300 92 C312 92 314 112 292 128 Z" fill="#c8001b" stroke="#c8001b"/><path d="M252 156 H324 M252 168 H300"/></g>' +
+        '<rect class="draw" x="150" y="54" width="100" height="132" rx="6" fill="#fff"/><rect x="158" y="62" width="84" height="78" rx="3" fill="#ececec" stroke="none"/><circle cx="186" cy="84" r="9"/><path d="M160 138 L190 106 L210 126 L222 114 L240 138"/><path d="M158 158 H234 M158 172 H210"/></g>' +
+        TXT(200, 230) + "video, photo, posts</text>" },
+
+        /* 5. Bottom of the funnel: landing page with VSL, and a conversation */
+        loop: { label: "Scene 05", vb: "0 0 400 250", title: "Sketch of a landing page with a video, and chat bubbles from call setters", svg:
+        G + '<rect class="draw" x="36" y="50" width="214" height="144" rx="10" fill="#fff"/><path d="M36 74 H250"/><circle cx="50" cy="62" r="3.5" fill="#0a0a0a"/><circle cx="62" cy="62" r="3.5" fill="#0a0a0a"/><circle cx="74" cy="62" r="3.5" fill="#0a0a0a"/>' +
+        '<path d="M54 94 H150 M54 108 H124" stroke-width="3.4"/><circle class="fade" cx="206" cy="118" r="22" fill="#c8001b" stroke="#c8001b"/><path d="M199 107 V129 L218 118 Z" fill="#fff" stroke="#fff" stroke-width="1"/>' +
+        '<rect x="54" y="150" width="82" height="24" rx="12" fill="#0a0a0a"/><path d="M70 162 H120" stroke="#fff"/>' +
+        '<rect class="draw" x="272" y="56" width="100" height="44" rx="12" fill="#fff"/><path class="draw" d="M286 100 L280 112 L298 100"/><circle cx="298" cy="78" r="4" fill="#0a0a0a"/><circle cx="322" cy="78" r="4" fill="#0a0a0a"/><circle cx="346" cy="78" r="4" fill="#0a0a0a"/>' +
+        '<rect class="fade" x="290" y="124" width="82" height="40" rx="12" fill="#c8001b" stroke="#c8001b"/><path class="draw" d="M318 144 L328 154 L346 134" stroke="#fff" stroke-width="3.4"/><path class="fade" d="M360 164 L368 176 L348 164" fill="#c8001b" stroke="#c8001b"/></g>' +
+        TXT(143, 230, 20) + "Page + VSL</text>" + TXT(320, 230, 20) + "Setters + nurture</text>" },
+
+        /* Teams: three circles that overlap */
+        venn: { label: "", vb: "0 0 400 340", ratio: "400 / 340", title: "Three overlapping circles: paid ads and strategy, content, and production, with FailSafe in the middle", svg:
+        G.replace('fill="none"', 'fill="rgba(200,0,27,0.12)"') +
+        '<circle class="draw" cx="200" cy="112" r="100"/><circle class="draw" cx="142" cy="212" r="100"/><circle class="draw" cx="258" cy="212" r="100"/></g>' +
+        TXT(200, 62, 22) + "Ads + Strategy</text>" + TXT(105, 256, 22) + "Content</text>" + TXT(295, 256, 20) + "Production</text>" + TXT(200, 190, 20, "middle", "red") + "FailSafe</text>" }
+    };
+    function sketch(key, opts) {
+        const S = SCENES[key], o = opts || {};
+        const el = h("div", { class: "sk" + (o.tilt ? " flip-tilt" : ""), role: "img", "aria-label": S.title, style: S.ratio ? "aspect-ratio:" + S.ratio : null },
+        h("span", { class: "tape", "aria-hidden": "true" }),
+        S.label ? h("span", { class: "scene", "aria-hidden": "true" }, S.label) : null);
+        el.insertAdjacentHTML("beforeend", '<svg viewBox="' + S.vb + '" aria-hidden="true" focusable="false">' + S.svg + "</svg>");
+        el.querySelectorAll(".draw").forEach((n) => n.setAttribute("pathLength", "1"));
+        el.querySelectorAll(".draw").forEach((n, i) => n.style.setProperty("--d", (i * 0.12).toFixed(2) + "s"));
+        if (io) io.observe(el);
+        return el;
+    }
+
+    /* ---------- Meta Pixel events ----------
+        Standard events (use these for conversions and ad optimization):
+        PageView (in <head>), ViewContent (case studies seen), Lead (qualified quiz submit),
+        Schedule (meeting booked on the HubSpot calendar).
+        Custom events (use these for audiences and custom conversions):
+        CTAClick, SectionView, ScrollDepth, TimeOnPage, CaseVideoPlay, CaseVideo50, CaseVideoComplete,
+        FAQOpen, QuizStart, QuizStep, QuizDisqualified, OutboundClick. */
+    const px = (kind, name, params, opts) => { try { if (window.fbq) opts ? fbq(kind, name, params || {}, opts) : fbq(kind, name, params || {}); } catch (_) {} };
+    const track = (name, params, opts) => px("track", name, params, opts);
+    const trackCustom = (name, params) => px("trackCustom", name, params);
+    const newEventId = (name) => name + "." + Date.now() + "." + Math.random().toString(36).slice(2, 10);
+    const sectionOf = (el) => { const sec = el.closest("section"); return sec ? (sec.id || "hero") : "page"; };
+
+    /* Case study and FAQ videos (not the looping ads): play, halfway, finished. */
+    let vimeoApi = null;
+    function loadVimeoApi() {
+        if (!vimeoApi) vimeoApi = new Promise((ok, fail) => {
+        if (window.Vimeo && window.Vimeo.Player) return ok(window.Vimeo.Player);
+        const sc = document.createElement("script"); sc.src = "https://player.vimeo.com/api/player.js"; sc.async = true;
+        sc.onload = () => (window.Vimeo && window.Vimeo.Player ? ok(window.Vimeo.Player) : fail()); sc.onerror = fail;
+        document.head.appendChild(sc);
+        });
+        return vimeoApi;
+    }
+    function watchVideo(iframe, title) {
+        if (!CONFIG.pixelId || !/player\.vimeo\.com/.test(iframe.src)) return;
+        loadVimeoApi().then((Player) => {
+        const pl = new Player(iframe), sent = {};
+        const once = (key, name, extra) => { if (sent[key]) return; sent[key] = true; trackCustom(name, Object.assign({ video: title }, extra)); };
+        pl.on("play", () => once("play", "CaseVideoPlay"));
+        pl.on("timeupdate", (d) => { if (d && d.percent >= 0.5) once("half", "CaseVideo50"); });
+        pl.on("ended", () => once("end", "CaseVideoComplete"));
+        }).catch(() => {});
+    }
+
+    /* Videos autoplay muted (browsers block sound until a tap). One red "Tap for sound" button
+        covers the video. Tapping it turns the sound on and starts the video over from the top.
+        If sound gets turned on any other way, the button goes away so there is only one control. */
+    function addSoundButton(box, eventName, params) {
+        const frame = box.querySelector("iframe");
+        if (!frame || !/player\.vimeo\.com/.test(frame.src)) return;
+        const btn = h("button", { type: "button", class: "vsl-cover", "aria-label": "Turn on sound and play from the start" },
+        h("span", { class: "vsl-sound" },
+            h("span", { class: "vsl-ic", html: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>' }),
+            "Tap for sound"));
+        box.append(btn);
+        const player = loadVimeoApi().then((Player) => {
+        const pl = new Player(frame);
+        pl.on("volumechange", () => pl.getMuted().then((m) => { if (!m) btn.remove(); }).catch(() => {}));
+        return pl;
+        });
+        player.catch(() => {});
+        btn.addEventListener("click", () => {
+        btn.remove();
+        trackCustom(eventName, params);
+        player.then((pl) => {
+            pl.setMuted(false).catch(() => {});
+            pl.setVolume(1).catch(() => {});
+            pl.setCurrentTime(0).catch(() => {});
+            pl.play().catch(() => {});
+        }).catch(() => {});
+        });
+    }
+
+    /* ---------- Hero ---------- */
+    CONFIG.headline.forEach((p) => $("#h1").append(p.hl ? h("span", { class: "hl" }, p.hl) : p.em ? h("em", {}, p.em) : p.text));
+    setText("hero-sub", CONFIG.heroSub);
+    document.querySelectorAll("[data-cta]").forEach((a) => { a.textContent = CONFIG.cta; });
+    if (hasVideo(CONFIG.heroVideo)) {
+        const hv = $("#hero-video"); hv.hidden = false;
+        /* Browsers only allow autoplay when the video starts muted. So the VSL autoplays muted,
+        and a "Tap for sound" button turns the sound on and starts it over from the top. */
+        const box = media(CONFIG.heroVideo, { autoplay: true, muted: true, lazy: false, title: "FailSafe Media VSL" });
+        hv.append(box);
+        addSoundButton(box, "VSLSoundOn");
+    } else if (CONFIG.videoSlots) {
+        const hv = $("#hero-video"); hv.hidden = false;
+        hv.append(slotBox("VSL goes here", "16:9 Vimeo video. Paste the link in CONFIG.heroVideo."));
+    }
+    if (!hasVideo(CONFIG.heroVideo)) missing.push("Hero VSL (CONFIG.heroVideo), the funnel overview shows until then");
+    const nF = CONFIG.funnel.length;
+    CONFIG.funnel.forEach((f, i) => {
+        const r = f.end ? 0 : (i / (nF - 1)) * 0.6, c = (a, b) => Math.round(a + (b - a) * r);
+        const li = h("li", { class: f.end ? "end" : "", style: "--i:" + i + ";--bar:rgb(" + c(26, 200) + "," + c(26, 0) + "," + c(26, 27) + ")" },
+        h("div", { class: "fb" }, h("span", { class: "fb-n" }, f.end ? "✓" : String(i + 1).padStart(2, "0")), h("b", {}, f.t)),
+        h("span", { class: "fb-d" }, f.d));
+        reveal(li, i * 0.1);
+        $("#fbars").append(li);
+    });
+
+    /* ---------- Case study cards (all the same size, Exeter first) ---------- */
+    if (CONFIG.show.work) {
+        setText("work-eyebrow", CONFIG.work.eyebrow); setText("work-title", CONFIG.work.title); setText("work-sub", CONFIG.work.sub);
+        CONFIG.cases.forEach((c, i) => {
+        const quote = c.quote ? h("blockquote", { class: "quote" }, "“" + c.quote + "”") : c.takeaway ? h("div", { class: "quote take" }, h("span", { class: "tk" }, "The takeaway"), h("p", {}, c.takeaway)) : (T ? h("p", { class: "quote ph" }, "Optional: add a short quote from the video in CONFIG.cases (" + c.id + ").quote") : null);
+        const todo = c.todo && T ? h("p", { class: "quote ph" }, "To do: " + c.todo) : null;
+        const hasAd = hasVideo(c.ad);
+        const card = h("article", { class: "case" + (c.featured ? " feat" : "") },
+            h("div", { class: "mwrap" }, h("div", { class: "mrow" + (hasAd ? "" : " solo") },
+            h("figure", { class: "mfig" }, media(c.video, { title: c.title || c.name }), h("figcaption", { class: "mcap" }, "Case study")),
+            hasAd ? h("figure", { class: "mfig ad" }, adBox(c.ad, c.adTitle || (c.name + " ad")), h("figcaption", { class: "mcap" }, "The ad we ran")) : null)),
+            h("div", { class: "case-body" },
+            h("div", { class: "case-main" },
+                h("div", { class: "tags" }, c.featured ? h("span", { class: "tag solid" }, "Featured") : null, (c.tags || []).map((t) => h("span", { class: "tag" }, t))),
+                h("h3", {}, c.name),
+                c.owner ? h("p", { class: "who" }, c.owner) : null,
+                h("p", { class: "story" }, c.story),
+                quote, todo),
+            c.tiles && c.tiles.length ? tilesEl(c.tiles) : null));
+        reveal(card, (i % 2) * 0.1);
+        $("#cases").append(card);
+        if (!hasVideo(c.video)) missing.push("Case study video: " + c.name);
+        if (!hasAd) missing.push("Ad video: " + c.name);
+        if (c.todo) missing.push(c.todo);
+        });
+    } else sectionOff("work");
+
+    /* ---------- The full funnel, scene by scene ---------- */
+    const OWN = { us: "Our part", you: "Your part" };
+    if (CONFIG.show.how) {
+        setText("how-eyebrow", CONFIG.how.eyebrow); setText("how-title", CONFIG.how.title); setText("how-sub", CONFIG.how.sub);
+        CONFIG.stages.forEach((st, i) => {
+        const card = h("article", { class: "stage" + (i % 2 ? " flip" : "") },
+            sketch(st.scene, { tilt: i % 2 }),
+            h("div", { class: "stage-copy" },
+            h("div", { class: "num" }, String(i + 1).padStart(2, "0")),
+            h("h3", {}, st.t),
+            h("p", { class: "body" }, st.d),
+            h("ul", {}, (st.items || []).map((x) => h("li", {}, x))),
+            st.upgrade ? h("p", { class: "upgrade" }, h("b", {}, "FailSafe System"), st.upgrade) : null,
+            h("div", { class: "owners" }, st.owners.map((o) => h("span", { class: "owner " + o }, OWN[o])))));
+        reveal(card);
+        $("#stages").append(card);
+        });
+    } else sectionOff("how");
+
+    /* ---------- Our part vs your part ---------- */
+    if (CONFIG.show.parts) {
+        const Pp = CONFIG.parts;
+        setText("parts-eyebrow", Pp.eyebrow); setText("parts-title", Pp.title);
+        const total = Pp.ours.length + Pp.yours.length;
+        $("#parts").append(
+        reveal(h("div", { class: "part us" },
+            h("div", { class: "k" }, "Our part"),
+            h("h3", {}, "Everything Else"),
+            h("ol", {}, Pp.ours.map((x) => h("li", {}, x))))),
+        reveal(h("div", { class: "part you" },
+            h("div", { class: "k" }, "Your part"),
+            h("h3", {}, "Just Two Things"),
+            h("ol", {}, Pp.yours.map((x) => h("li", {}, h("div", {}, x.t, h("small", {}, x.d))))),
+            h("div", { class: "easy" }, "That's it. ", h("span", {}, "We handle the rest.")),
+            h("div", { class: "meter" }, "Who carries the load",
+            h("div", { class: "bar" }, h("i", { style: "width:" + Math.round((Pp.ours.length / total) * 100) + "%;background:#c8001b" }), h("i", { style: "width:" + Math.round((Pp.yours.length / total) * 100) + "%;background:#0a0a0a" })),
+            h("div", { class: "ends" }, h("span", { style: "color:#c8001b" }, "Us"), h("span", {}, "You")))), 0.1));
+    } else sectionOff("parts-sec");
+
+    /* ---------- Three teams ---------- */
+    if (CONFIG.show.teams) {
+        const Tm = CONFIG.teams;
+        setText("teams-eyebrow", Tm.eyebrow); setText("teams-title", Tm.title);
+        $("#teams").append(
+        sketch("venn"),
+        reveal(h("div", {},
+            h("p", { class: "lead" }, Tm.lead),
+            h("div", { class: "people" }, Tm.people.map((p) => h("div", { class: "person" }, h("span", { class: "ic", html: icon(p.icon) }), h("div", {}, h("b", {}, p.role), h("span", { class: "n" }, p.name))))))));
+    } else sectionOff("teams-sec");
+
+    /* ---------- FAQ accordion (one open at a time) ---------- */
+    if (CONFIG.show.faq) {
+        setText("faq-title", CONFIG.faq.title); setText("faq-sub", CONFIG.faq.sub);
+        const items = [];
+        const closeItem = (it) => { it.el.classList.remove("open"); it.btn.setAttribute("aria-expanded", "false"); it.vslot.replaceChildren(); };
+        CONFIG.faqs.forEach((f, i) => {
+        const btn = h("button", { type: "button", class: "faq-q", id: "faq-q-" + i, "aria-expanded": "false", "aria-controls": "faq-a-" + i },
+            h("span", { class: "faq-n" }, String(i + 1).padStart(2, "0")), h("span", { class: "faq-t" }, f.q), h("span", { class: "faq-i", html: icon("plus") }));
+        const vslot = h("div", { class: "vslot" });
+        const el = h("div", { class: "faq-item" }, btn, h("div", { class: "faq-a", id: "faq-a-" + i, role: "region", "aria-labelledby": "faq-q-" + i }, h("div", {}, h("div", { class: "in" }, vslot, h("p", {}, f.a)))));
+        const it = { el, btn, vslot };
+        items.push(it);
+        btn.addEventListener("click", () => {
+            const was = el.classList.contains("open");
+            items.forEach(closeItem);
+            if (!was) { el.classList.add("open"); btn.setAttribute("aria-expanded", "true"); trackCustom("FAQOpen", { question: f.q }); fillVideo(true); }
+        });
+        function fillVideo(autoplay) {
+            if (hasVideo(f.video)) {
+            const box = media(f.video, { autoplay: autoplay, muted: autoplay, title: "Answer " + (i + 1) });
+            vslot.replaceChildren(box);
+            if (autoplay) addSoundButton(box, "FAQSoundOn", { question: f.q });
+            }
+            else if (CONFIG.videoSlots) vslot.replaceChildren(slotBox("Video answer " + (i + 1) + " goes here", "16:9 Vimeo video. Paste the link in CONFIG.faqs."));
+        }
+        $("#faq").append(el);
+        });
+    } else { sectionOff("faq-sec"); document.querySelectorAll("[data-faq-link]").forEach((a) => a.remove()); }
+
+    /* ---------- Qualify quiz ----------
+        Same questions, options, field names, HubSpot form, and Zapier hook as the earlier
+        funnel page. Revenue under $30k goes to the not-a-fit screen. Everyone else submits
+        and gets Ben's calendar. */
+    const Q = CONFIG.quiz;
+    setText("q-eyebrow", Q.eyebrow); setText("q-title", Q.title); setText("q-lead", Q.lead);
+    const quiz = $("#quiz");
+    const opt = (v, label) => '<button type="button" class="opt-btn" data-value="' + v.replace(/"/g, "&quot;") + '"><span>' + (label || v) + "</span>" + ARROW + "</button>";
+    quiz.innerHTML =
+        '<div id="progressWrap"><div class="qlabel" id="stepLabel">Step 1 of 4</div><div class="segs">' + [1, 2, 3, 4].map((n) => '<div class="seg" data-seg="' + n + '"></div>').join("") + "</div></div>" +
+        '<div class="step-panel active" data-step="1"><h3>What\'s your primary source for generating leads right now?</h3><div class="opts" data-group="leadSource">' +
+        ["Referrals", "Paid Ads", "LinkedIn Outreach", "Organic Media", "Print Media", "Nothing consistent"].map((v) => opt(v)).join("") + "</div></div>" +
+        '<div class="step-panel" data-step="2"><h3>What is your monthly sales revenue?</h3><div class="opts" data-group="revenue">' +
+        ["Less than $30k", "$30k - $100k", "$100k - $500k", "$500k +"].map((v) => opt(v)).join("") + "</div></div>" +
+        '<div class="step-panel" data-step="3"><h3>Do you know you\'ll need to book a call in the next step?</h3><div class="opts" data-group="bookingPref">' +
+        opt("yes", "Yes, I'll book it now") + opt("no", "No, call me to schedule") + "</div></div>" +
+        '<div class="step-panel" data-step="4"><h3>Almost done, where should we send your plan?</h3><div class="fields">' +
+        '<div class="grid-2"><div class="field"><label for="firstName">First Name</label><input id="firstName" type="text" autocomplete="given-name"></div><div class="field"><label for="lastName">Last Name</label><input id="lastName" type="text" autocomplete="family-name"></div></div>' +
+        '<div class="grid-2"><div class="field"><label for="phone">Phone</label><input id="phone" type="tel" autocomplete="tel"></div><div class="field"><label for="email">Email</label><input id="email" type="email" autocomplete="email"></div></div>' +
+        '<div class="field"><label for="website">Company Website</label><input id="website" type="text" autocomplete="url"></div>' +
+        '<div class="field"><label for="company">Company Name</label><input id="company" type="text" autocomplete="organization"></div></div></div>' +
+        '<div class="step-panel" data-step="5"><div class="done"><div class="ok"><svg width="24" height="18" viewBox="0 0 24 18" fill="none"><path d="M2 9L9 16L22 2" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>' +
+        '<div id="confirmYes"><h3>You\'re All Set, <span id="nameYes"></span></h3><p>Grab a time that works for you and we\'ll map out your custom FailSafe Funnel.</p></div>' +
+        '<div id="confirmNo" hidden><h3>Thanks, <span id="nameNo"></span></h3><p>We\'ll call you within one business day to get this on the calendar. Or grab a time yourself right here:</p></div>' +
+        '<div class="meetings" id="meetingsWrap"><div class="meetings-iframe-container" data-src="' + Q.meetingsUrl + '?embed=true"></div></div>' +
+        '<a class="alt" href="' + Q.meetingsUrl + '" target="_blank" rel="noopener">Trouble loading the calendar? Open it in a new tab →</a></div></div>' +
+        '<div class="step-panel" data-step="6"><div class="done"><div class="ok no"><svg width="22" height="22" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="8.5" stroke="white" stroke-width="1.5"/><path d="M10 6V11M10 13.6V13.7" stroke="white" stroke-width="2" stroke-linecap="round"/></svg></div>' +
+        '<h3>Not Quite A Fit Yet</h3><p>Right now, the FailSafe Funnel is built for service businesses doing $30k+ a month. That\'s where this system creates the most leverage. Take a look at what we do in the meantime.</p>' +
+        '<a href="' + Q.fallbackUrl + '" target="_blank" rel="noopener" class="cta ghost">Visit failsafe.media</a>' +
+        '<button type="button" class="linkbtn" id="dqBackBtn">← Back to questions</button></div></div>' +
+        '<div class="navrow" id="navRow"><button type="button" class="linkbtn" id="backBtn" style="visibility:hidden">← Back</button><button type="button" class="cta sm" id="nextBtn" disabled>Next →</button></div>';
+
+    const state = { step: 1, leadSource: null, revenue: null, bookingPref: null };
+    let quizStarted = false, leadEventId = "";
+    const panels = quiz.querySelectorAll(".step-panel"), segs = quiz.querySelectorAll(".seg");
+    const backBtn = $("#backBtn"), nextBtn = $("#nextBtn");
+    const val = (id) => document.getElementById(id).value.trim();
+    function isValid() {
+        if (state.step === 1) return !!state.leadSource;
+        if (state.step === 2) return !!state.revenue;
+        if (state.step === 3) return !!state.bookingPref;
+        if (state.step === 4) return val("firstName") !== "" && val("email") !== "";
+        return true;
+    }
+    let meetingsLoaded = false;
+    function loadMeetingsEmbed() {
+        if (meetingsLoaded) return;
+        meetingsLoaded = true;
+        const s = document.createElement("script");
+        s.src = "https://static.hsappstatic.net/MeetingsEmbed/ex/MeetingsEmbedCode.js"; s.async = true;
+        document.body.appendChild(s);
+    }
+    function render() {
+        panels.forEach((p) => p.classList.toggle("active", Number(p.dataset.step) === state.step));
+        const c = Math.min(state.step, 4);
+        $("#stepLabel").textContent = "Step " + c + " of 4";
+        segs.forEach((s) => s.classList.toggle("filled", Number(s.dataset.seg) <= c));
+        $("#progressWrap").style.display = state.step <= 4 ? "block" : "none";
+        $("#navRow").style.display = state.step <= 4 ? "flex" : "none";
+        backBtn.style.visibility = state.step > 1 && state.step <= 4 ? "visible" : "hidden";
+        nextBtn.textContent = (state.step === 4 ? "Get My Custom Plan" : "Next") + " →";
+        nextBtn.disabled = !isValid();
+        quiz.classList.toggle("wide", state.step === 5);
+        if (state.step === 5) {
+        const fn = val("firstName") || "there", yes = state.bookingPref === "yes";
+        $("#confirmYes").hidden = !yes; $("#confirmNo").hidden = yes;
+        $("#nameYes").textContent = fn; $("#nameNo").textContent = fn;
+        loadMeetingsEmbed();
+        }
+    }
+    const getCookie = (name) => { const m = document.cookie.match("(^|;)\\s*" + name + "\\s*=\\s*([^;]+)"); return m ? decodeURIComponent(m.pop()) : ""; };
+    function submitToHubSpot() {
+        const url = "https://api.hsforms.com/submissions/v3/integration/submit/" + Q.hubspotPortalId + "/" + Q.hubspotFormGuid;
+        const labels = { yes: "Yes, I'll book it now", no: "No, call me to schedule" };
+        const fields = [
+        { name: "firstname", value: val("firstName") }, { name: "lastname", value: val("lastName") },
+        { name: "email", value: val("email") }, { name: "phone", value: val("phone") },
+        { name: "company", value: val("company") }, { name: "website", value: val("website") },
+        { name: "what_s_your_primary_source_for_generating_leads_right_now_", value: state.leadSource || "" },
+        { name: "what_is_your_monthly_sales", value: state.revenue || "" },
+        { name: "do_you_know_youll_need_to_book_a_call_in_the_next_step", value: labels[state.bookingPref] || "" }
+        ];
+        const context = { pageUri: location.href, pageName: document.title };
+        const hutk = getCookie("hubspotutk"); if (hutk) context.hutk = hutk;
+        fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ fields, context }) })
+        .then((res) => { if (!res.ok) console.error("HubSpot rejected the submission (status " + res.status + ")"); })
+        .catch((err) => console.error("HubSpot submit request failed", err));
+    }
+    /* Advanced matching: gives Meta the lead's email, name and phone (the pixel hashes them
+        before sending) so more conversions are matched to the people who saw the ads. */
+    function matchUser() {
+        if (!CONFIG.pixelId || !window.fbq) return;
+        const d = {}, ph = val("phone").replace(/\D/g, "");
+        if (val("email")) d.em = val("email").toLowerCase();
+        if (val("firstName")) d.fn = val("firstName").toLowerCase();
+        if (val("lastName")) d.ln = val("lastName").toLowerCase();
+        if (ph) d.ph = ph.length === 10 ? "1" + ph : ph;
+        try { fbq("init", CONFIG.pixelId, d); } catch (_) {}
+    }
+    function submitToZapier() {
+        if (!Q.zapierUrl) return;
+        const p = new URLSearchParams();
+        p.append("firstName", val("firstName")); p.append("lastName", val("lastName")); p.append("email", val("email")); p.append("phone", val("phone"));
+        p.append("company", val("company")); p.append("website", val("website")); p.append("leadSource", state.leadSource || "");
+        p.append("revenue", state.revenue || ""); p.append("bookingPref", state.bookingPref || ""); p.append("pageUri", location.href); p.append("submittedAt", new Date().toISOString());
+        // For a Conversions API step in Zapier: same event ID as the browser Lead (so Meta counts it once) plus Meta's cookies.
+        p.append("fbEventId", leadEventId); p.append("fbp", getCookie("_fbp")); p.append("fbc", getCookie("_fbc"));
+        fetch(Q.zapierUrl, { method: "POST", body: p }).catch((err) => console.error("Zapier submit failed", err));
+    }
+    quiz.querySelectorAll("[data-group]").forEach((group) => {
+        const key = group.dataset.group;
+        group.querySelectorAll(".opt-btn").forEach((btn) => btn.addEventListener("click", () => {
+        if (!quizStarted) { quizStarted = true; trackCustom("QuizStart"); }
+        state[key] = btn.dataset.value;
+        group.querySelectorAll(".opt-btn").forEach((b) => b.classList.toggle("selected", b === btn));
+        render();
+        }));
+    });
+    ["firstName", "email"].forEach((id) => document.getElementById(id).addEventListener("input", render));
+    backBtn.addEventListener("click", () => { if (state.step > 1) { state.step -= 1; render(); } });
+    nextBtn.addEventListener("click", () => {
+        if (!isValid()) return;
+        const answers = { 1: state.leadSource, 2: state.revenue, 3: state.bookingPref };
+        if (state.step <= 3) trackCustom("QuizStep", { step: state.step, answer: answers[state.step] || "" });
+        if (state.step === 2 && state.revenue === Q.minRevenueFail) { trackCustom("QuizDisqualified", { revenue: state.revenue }); state.step = 6; render(); return; }
+        if (state.step === 4) {
+        leadEventId = newEventId("lead");
+        matchUser();
+        submitToHubSpot(); submitToZapier();
+        track("Lead", { content_name: "Qualify Quiz", lead_source: state.leadSource || "", monthly_revenue: state.revenue || "", booking_pref: state.bookingPref || "" }, { eventID: leadEventId });
+        }
+        if (state.step < 5) { state.step += 1; render(); }
+    });
+    $("#dqBackBtn").addEventListener("click", () => { state.step = 2; render(); });
+    render();
+
+    /* CTA buttons: scroll so the quiz section sits at the top, then check again and
+        correct any gap from content that grew during the scroll. */
+    const book = $("#qualify"), BOOK_OFFSET = 12;
+    function alignBook(step) {
+        const off = book.getBoundingClientRect().top - BOOK_OFFSET;
+        if (Math.abs(off) > 3 && step < 5) {
+        window.scrollBy({ top: off, behavior: step === 0 && !reduce ? "smooth" : "instant" });
+        setTimeout(() => alignBook(step + 1), step === 0 ? 1000 : 350);
+        }
+    }
+    document.querySelectorAll('a[href="#qualify"]').forEach((a) => a.addEventListener("click", (e) => {
+        e.preventDefault(); alignBook(0);
+        try { history.replaceState(null, "", "#qualify"); } catch (_) {}
+    }));
+    if (location.hash === "#qualify") window.addEventListener("load", () => setTimeout(() => alignBook(1), 150));
+
+    /* ---------- Engagement tracking ---------- */
+    if (CONFIG.pixelId) {
+        document.querySelectorAll("[data-cta]").forEach((a) => a.addEventListener("click", () => trackCustom("CTAClick", { location: sectionOf(a), text: a.textContent.trim() })));
+        document.querySelectorAll("[data-faq-link]").forEach((a) => a.addEventListener("click", () => trackCustom("FAQLinkClick", { location: sectionOf(a) })));
+        document.addEventListener("click", (e) => {
+        const a = e.target.closest && e.target.closest("a[href^='http']");
+        if (a && a.host !== location.host) trackCustom("OutboundClick", { url: a.href, text: a.textContent.trim().slice(0, 80), location: sectionOf(a) });
+        });
+        // Each section once, when it reaches the top 60 percent of the screen. Case studies also send ViewContent.
+        if ("IntersectionObserver" in window) {
+        const seen = new Set();
+        const sio = new IntersectionObserver((ents) => ents.forEach((en) => {
+            const id = en.target.id;
+            if (!en.isIntersecting || seen.has(id)) return;
+            seen.add(id); sio.unobserve(en.target);
+            trackCustom("SectionView", { section: id });
+            if (id === "work") track("ViewContent", { content_name: "Case Studies", content_category: "Portfolio" });
+        }), { threshold: 0, rootMargin: "0px 0px -40% 0px" });
+        ["work", "how", "parts-sec", "teams-sec", "faq-sec", "qualify"].forEach((id) => { const el = document.getElementById(id); if (el && !el.hidden) sio.observe(el); });
+        }
+        const depths = [25, 50, 75, 90], hit = {};
+        let ticking = false;
+        window.addEventListener("scroll", () => {
+        if (ticking) return; ticking = true;
+        requestAnimationFrame(() => {
+            ticking = false;
+            const max = document.documentElement.scrollHeight - innerHeight;
+            const pct = max > 0 ? (scrollY / max) * 100 : 100;
+            depths.forEach((d) => { if (pct >= d && !hit[d]) { hit[d] = true; trackCustom("ScrollDepth", { percent: d }); } });
+        });
+        }, { passive: true });
+        // Time on page counts only while the tab is visible.
+        let active = 0; const marks = [30, 60, 120, 300];
+        setInterval(() => { if (document.visibilityState !== "visible") return; active += 5; if (marks.includes(active)) trackCustom("TimeOnPage", { seconds: active }); }, 5000);
+        // The HubSpot calendar tells the page when a meeting is booked.
+        let booked = false;
+        window.addEventListener("message", (e) => {
+        if (booked || !/hubspot\.com$/.test((() => { try { return new URL(e.origin).hostname; } catch (_) { return ""; } })())) return;
+        if (e.data && e.data.meetingBookSucceeded) { booked = true; track("Schedule", { content_name: "Strategy Call" }, { eventID: newEventId("schedule") }); }
+        });
+    }
+
+    /* ---------- Footer ---------- */
+    const privacy = $("#privacy");
+    if (CONFIG.privacyUrl) privacy.href = CONFIG.privacyUrl; else { privacy.parentElement.hidden = true; missing.push("Privacy policy URL (CONFIG.privacyUrl)"); }
+    $("#yr").textContent = new Date().getFullYear();
+
+    /* ---------- Template mode bar ---------- */
+    if (T) {
+        $("#tbar").hidden = false;
+        $("#tbar-sum").textContent = "TEMPLATE MODE: " + missing.length + " items still need content. Set CONFIG.templateMode to false before you share this page.";
+        missing.forEach((m) => $("#tbar-list").append(h("li", {}, m)));
+    }
+    })();
+    </script>
+{% endblock %}
+
+
+
