@@ -3283,12 +3283,19 @@ html {
         }
 
         .cs-content {
-            width: 52%;
-            max-width: calc(550/16 * 1rem);
+            /* wide enough for the full-size title to sit on 2 lines
+               ("How We Can / Help You") - the vertical video needs less room */
+            width: 60%;
+            max-width: calc(820/16 * 1rem);
             /* sends it to the right in the 2nd position */
             order: 2;
             /* prevents flexbox from squishing it */
             flex: none;
+        }
+
+        .cs-title {
+            /* even line lengths instead of a lone last word */
+            text-wrap: balance;
         }
 
         .cs-ul {
@@ -3308,6 +3315,11 @@ html {
         padding-bottom: 0;
         .cs-container {
             align-items: stretch;
+        }
+
+        .cs-content {
+            /* title grows to 144px here - "How We Can" needs ~780px */
+            width: 64%;
         }
 
         .cs-video-wrapper {
@@ -3449,18 +3461,15 @@ html {
         }
 
         .cs-content {
-            max-width: calc(304 / 12 * 1rem);
+            /* wide enough for the full-size title - "Strategy" needs ~590px at
+               the 144px max header size. The picture takes the rest and crops
+               its sides (object-fit: cover) */
+            width: 48%;
+            max-width: calc(620 / 16 * 1rem);
+            /* prevents flexbox from squishing it */
+            flex: none;
             /* 32px - 64px, ensures theres always a gap at the bottom to space out the content from the bottom of the container and let the colored rectangle shape be a little bigger and take up more space */
             padding-bottom: clamp(2rem, 7vw, 4rem);
-            /* lets the title size itself to this column's width (cqi units) */
-            container-type: inline-size;
-        }
-
-        .cs-title {
-            /* the global header size scales with the viewport, but this column
-               stays narrow, so cap it to the column width so "Strategy" never
-               overflows */
-            font-size: min(var(--headerFontSize), 22cqi);
         }
 
         .cs-text {
