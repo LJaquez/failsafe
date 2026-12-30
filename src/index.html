@@ -144,11 +144,11 @@ tags: "sitemap" # content/content.json will make sure that all pages in content/
     <div id="services" class="cs-container">
         <div class="cs-content">
             <div class="cs-tabs" role="tablist">
-                <button class="cs-tab active" data-service="ads">Paid Advertising</br>Campaigns</button>
-                <button class="cs-tab" data-service="short">Short-Form</br>Video Content</button>
-                <button class="cs-tab" data-service="hybrid">Hybrid Marketing</br>Systems</button>
-                <button class="cs-tab" data-service="social">Social Media</br>Management</button>
-                <button class="cs-tab" data-service="realestate">Real Estate</br>Listing Media</button>
+                <button class="cs-tab active" role="tab" aria-selected="true" aria-controls="service-copy" data-service="ads">Paid Advertising <br>Campaigns</button>
+                <button class="cs-tab" role="tab" aria-selected="false" aria-controls="service-copy" data-service="short">Short-Form <br>Video Content</button>
+                <button class="cs-tab" role="tab" aria-selected="false" aria-controls="service-copy" data-service="hybrid">Hybrid Marketing <br>Systems</button>
+                <button class="cs-tab" role="tab" aria-selected="false" aria-controls="service-copy" data-service="social">Social Media <br>Management</button>
+                <button class="cs-tab" role="tab" aria-selected="false" aria-controls="service-copy" data-service="realestate">Real Estate <br>Listing Media</button>
             </div>
 
             <span class="cs-topper">Service</span>
@@ -157,7 +157,7 @@ tags: "sitemap" # content/content.json will make sure that all pages in content/
                 Paid Advertising Campaigns
             </h2>
 
-            <div class="cs-copy" id="service-copy">
+            <div class="cs-copy" id="service-copy" role="tabpanel" aria-labelledby="service-title">
                 <p class="cs-lead">
                     For lead generation and reach that puts money back into your business.
                 </p>
@@ -286,8 +286,12 @@ tags: "sitemap" # content/content.json will make sure that all pages in content/
         tab.addEventListener("click", () => {
             const service = services[tab.dataset.service];
 
-            tabs.forEach((item) => item.classList.remove("active"));
+            tabs.forEach((item) => {
+                item.classList.remove("active");
+                item.setAttribute("aria-selected", "false");
+            });
             tab.classList.add("active");
+            tab.setAttribute("aria-selected", "true");
 
             title.textContent = service.title;
             copy.innerHTML = service.copy;
@@ -588,7 +592,7 @@ tags: "sitemap" # content/content.json will make sure that all pages in content/
                 <img loading="lazy" decoding="async"
                         src="/assets/images/reels.webp" alt="picture">
             </picture>
-            
+        </div>
     </div>
 </section>
 

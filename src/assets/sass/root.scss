@@ -1955,10 +1955,12 @@ html {
         position: relative;
         z-index: 1;
         &:before {
-            /* black background on mobile */
+            /* black background on mobile - starts halfway down the picture
+               (section top padding + half the picture's height) so it always
+               covers all the text no matter how long it is */
             content: "";
             width: 100%;
-            height: 50%;
+            top: calc(clamp(3.75rem, 7.82vw, 6.25rem) + min(100vw - 2rem, 28.5625rem) * 0.7917);
             background: #1a1a1a;
             opacity: 1;
             position: absolute;
@@ -2066,6 +2068,8 @@ html {
         }
 
         .cs-title {
+            /* smaller on phones so "Connect With Us" doesn't break awkwardly */
+            font-size: clamp(2.25rem, 9vw, 3.125rem);
             color: var(--bodyTextColorWhite);
         }
 
@@ -2075,23 +2079,26 @@ html {
         }
 
         .cs-ul{
-            padding-left: 2rem;
-            padding-top: 1.5rem;
-            padding-bottom: 1.5rem;
-             
+            /* left-aligned block so bullets sit next to their text */
+            text-align: left;
+            max-width: calc(400/16 * 1rem);
+            margin: calc(24/16 * 1rem) 0;
+            padding: 0 0 0 calc(20/16 * 1rem);
         }
 
         .cs-li {
             height: auto;
-            /* 20px - 24px bottom */
-            /* 16px - 24px left & right */
             color: var(--bodyTextColorWhite);
             font-size: var(--bodyFontSize);
 		    line-height: 1.5em;
 		    text-align: inherit;
 		    width: 100%;
 		    max-width: 40.625rem;
-		    margin: 0;
+		    margin: 0 0 calc(8/16 * 1rem);
+
+            &:last-of-type {
+                margin-bottom: 0;
+            }
         }
 
         .cs-button-solid {
@@ -2158,8 +2165,10 @@ html {
 /* Tablet - 768px */
 @media only screen and (min-width: 48rem) {
     #cta-96 {
-        /* 144px - 225px - creates the white space above */
-        margin-top: clamp(9rem, 9.9vw, 14.0625rem);
+        /* no extra white space above - the content is always taller than the
+           picture (max 578px), so the picture never pokes out above the black
+           box and the previous section's bottom padding is enough */
+        margin-top: 0;
         padding-bottom: 0;
         position: relative;
         z-index: 1;
@@ -2199,6 +2208,14 @@ html {
             align-items: flex-start;
         }
 
+        .cs-title {
+            font-size: var(--headerFontSize);
+        }
+
+        .cs-ul {
+            max-width: none;
+        }
+
         .cs-picture {
             width: 41vw;
             max-width: calc(457/16 * 1rem);
@@ -2220,8 +2237,6 @@ html {
 /* Small Desktop - 1024px */
 @media only screen and (min-width: 64rem) {
     #cta-96 {
-        /* 144px - 200px */
-        margin-top: clamp(9em, 12.9vw, 12.5em);
         .cs-stripes {
             &:before {
                 margin-left: calc(-220/16 * 1rem);
@@ -2334,6 +2349,24 @@ html {
 			}
 		}
 
+		/* Two-column sitemap list */
+		.cs-nav-split {
+			display: grid;
+			grid-template-columns: repeat(2, auto);
+			justify-content: start;
+			column-gap: calc(48 / 16 * 1rem);
+			row-gap: calc(16 / 16 * 1rem);
+
+			.cs-nav-li {
+				margin-bottom: 0;
+			}
+
+			.cs-nav-title {
+				/* header spans both columns */
+				grid-column: 1 / -1;
+			}
+		}
+
 		.cs-header {
 			font-size: calc(16 / 16 * 1rem);
 			line-height: 1.5em;
@@ -2353,28 +2386,33 @@ html {
 			}
 		}
 
+		/* matches header nav links (#cs-navigation .cs-li-link) */
 		.cs-nav-link {
-			font-size: calc(16 / 16 * 1rem);
+			font-size: clamp(1rem, 0.8vw, 1.25rem);
 			text-decoration: none;
+			text-transform: uppercase;
+			font-weight: 600;
 			line-height: 1.5em;
 			color: var(--bodyTextColor);
 			position: relative;
+			transition: color 0.3s;
 
 			&:before {
 				/* underline */
 				content: "";
 				width: 0%;
-				height: calc(2 / 16 * 1rem);
-				background: var(--bodyTextColor);
+				height: 1px;
+				background: currentColor;
 				opacity: 1;
 				position: absolute;
 				display: block;
-				bottom: calc(-2 / 16 * 1rem);
+				bottom: -2px;
 				left: 0;
 				transition: width 0.3s;
 			}
 
 			&:hover {
+				color: var(--primaryShade);
 				&:before {
 					width: 100%;
 				}
@@ -3112,9 +3150,11 @@ html {
 
         .cs-video-wrapper {
             width: 100%;
-            height: 111vw;
-            max-height: calc(360/16 * 1rem);
-            display: block;
+            /* height comes from the video itself so it keeps its aspect ratio */
+            height: auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
             position: relative;
             z-index: 1;
 
@@ -3126,7 +3166,17 @@ html {
                 }
             }
 
-            video,
+            video {
+                /* natural aspect ratio, never cropped */
+                width: auto;
+                max-width: 100%;
+                height: auto;
+                /* always fits on screen, even for a vertical video on a phone */
+                max-height: 80vh;
+                max-height: 80svh;
+                display: block;
+            }
+
             .cs-picture {
                 width: 100%;
                 height: 100%;
@@ -3221,10 +3271,8 @@ html {
 @media only screen and (min-width: 48rem) {
     #why-choose-1840 {
         .cs-video-wrapper {
-            height: 90%;
-            max-height: 100%;
-            /* 420px - 740px */
-            min-height: clamp(26.25rem, 50vw, 46.25rem);
+            /* stays centered beside the text; video sizes itself */
+            align-self: center;
         }
 
         .cs-container {
@@ -3263,7 +3311,6 @@ html {
         }
 
         .cs-video-wrapper {
-            height: auto;
             margin-bottom: calc(140/16 * 1rem);
         }
     }
@@ -3405,6 +3452,15 @@ html {
             max-width: calc(304 / 12 * 1rem);
             /* 32px - 64px, ensures theres always a gap at the bottom to space out the content from the bottom of the container and let the colored rectangle shape be a little bigger and take up more space */
             padding-bottom: clamp(2rem, 7vw, 4rem);
+            /* lets the title size itself to this column's width (cqi units) */
+            container-type: inline-size;
+        }
+
+        .cs-title {
+            /* the global header size scales with the viewport, but this column
+               stays narrow, so cap it to the column width so "Strategy" never
+               overflows */
+            font-size: min(var(--headerFontSize), 22cqi);
         }
 
         .cs-text {
@@ -3904,6 +3960,45 @@ html {
         .cs-tab {
             padding: 1rem 0.75rem;
             font-size: 1rem;
+        }
+    }
+}
+
+/* Mobile only - 2 column grid of pill tabs so every option is visible at once */
+@media only screen and (max-width: 47.9375rem) {
+    #sbs-499 {
+        .cs-tabs {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.5rem;
+        }
+
+        .cs-tab {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 0.75rem 0.75rem;
+            border: 2px solid rgba(255, 255, 255, 0.6);
+            font-size: 0.9375rem;
+
+            /* odd one out (5th tab) spans the full row on one line */
+            &:last-child {
+                grid-column: 1 / -1;
+
+                br {
+                    display: none;
+                }
+            }
+
+            &:hover {
+                background: rgba(255, 255, 255, 0.18);
+            }
+
+            &.active {
+                background: #fff;
+                border-color: #fff;
+                color: var(--primary);
+            }
         }
     }
 }
