@@ -1,0 +1,238 @@
+---
+title: "Privacy Policy | FAIL/SAFE MEDIA"
+description: "How FAIL/SAFE MEDIA collects, uses, and shares your information, including calls, texts, cookies, advertising, and your privacy choices."
+permalink: "/privacy-policy/"
+---
+
+
+{% block head %}
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <link rel="canonical" href="https://failsafe.media/privacy-policy">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+        --bg: #0a0a0a; --surface: #111111; --border: #2b2b2b; --fg: #ffffff; --muted: #a8a8a8;
+        --red: #c8001b; --red-hot: #ff4d63;
+        --display: "Sifonn Pro", "Drupadi", "Archivo", system-ui, sans-serif;
+        --body: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+        color-scheme: dark;
+        }
+        *, *::before, *::after { box-sizing: border-box; }
+        html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+        body {
+        margin: 0; background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 16px; line-height: 1.6; overflow-x: hidden;
+        background-image: radial-gradient(ellipse at top, rgba(200, 0, 27, 0.12) 0%, rgba(0, 0, 0, 0) 60%);
+        background-size: 100% 70vh; background-repeat: no-repeat;
+        }
+        a { color: inherit; }
+        h1, h2, h3 { font-family: var(--display); font-weight: 800; text-wrap: balance; margin: 0; }
+        p { margin: 0; }
+        :focus-visible { outline: 2px solid var(--red-hot); outline-offset: 3px; }
+        .wrap { width: 100%; max-width: 48rem; margin-inline: auto; padding-inline: 16px; }
+        .top { display: flex; justify-content: center; padding: 14px 16px 10px; }
+        .logo { display: block; width: min(46vw, 170px); color: #fff; text-decoration: none; }
+        .logo svg { display: block; width: 100%; height: auto; aspect-ratio: 1470 / 327; }
+        .eyebrow { display: inline-block; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.18em; color: var(--red-hot); }
+        .hero { padding-block: 32px 8px; }
+        .hero h1 { font-size: clamp(1.75rem, 1.4rem + 1.8vw, 2.75rem); line-height: 1.1; text-transform: uppercase; margin-top: 10px; }
+        .updated { margin-top: 12px; color: var(--muted); font-size: 0.875rem; }
+        .toc { margin: 32px 0 8px; padding: 20px 22px; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; }
+        .toc h2 { font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--red-hot); margin-bottom: 10px; }
+        .toc ol { margin: 0; padding-left: 22px; columns: 2 16rem; column-gap: 28px; }
+        .toc li { padding-block: 3px; break-inside: avoid; }
+        .toc a { text-decoration: none; color: #fff; }
+        .toc a:hover { color: var(--red-hot); text-decoration: underline; text-underline-offset: 3px; }
+        .policy { padding-block: 16px 72px; }
+        .policy section { padding-top: 36px; scroll-margin-top: 16px; }
+        .policy h2 { font-size: clamp(1.375rem, 1.2rem + 0.9vw, 1.75rem); line-height: 1.2; text-transform: uppercase; letter-spacing: 0.01em; padding-bottom: 10px; border-bottom: 1px solid var(--border); margin-bottom: 16px; }
+        .policy p { margin-top: 14px; color: #e6e6e6; }
+        .policy ul { margin: 12px 0 0; padding-left: 22px; color: #e6e6e6; }
+        .policy li { margin-top: 8px; }
+        .policy li::marker { color: var(--red-hot); }
+        .policy strong { color: #fff; }
+        .policy a { color: var(--red-hot); text-underline-offset: 3px; }
+        .policy a:hover { color: #fff; }
+        .callout { margin-top: 18px; padding: 16px 18px; background: var(--surface); border-left: 3px solid var(--red); border-radius: 8px; }
+        .callout p { margin-top: 0; }
+        .disclaimer { margin-top: 40px; color: var(--muted); font-size: 0.8125rem; }
+        footer { padding: 48px 16px; text-align: center; color: rgba(255, 255, 255, 0.55); border-top: 1px solid var(--border); }
+        footer .logo { width: 200px; margin: 0 auto; opacity: 0.9; }
+        footer p { margin: 8px 0 0; font-size: 0.875rem; }
+        footer a { text-decoration: underline; text-underline-offset: 3px; }
+        footer .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 22px; margin-top: 14px; }
+        @media (min-width: 768px) { .wrap { padding-inline: 24px; } }
+        @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    </style>
+{% endblock %}
+
+{% block body %}
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="fs-logo" viewBox="0 0 1470 327"><path fill="currentColor" fill-rule="evenodd" d="M852.5 160.9C836.2 159.1 814.7 151.9 806.7 145.7L805 144.3 L808.6 136.4C810.6 132 812.3 128.4 812.4 128.3C812.5 128.2 816 129.8 820.1 132C836.3 140.5 853.3 144.4 873.5 144.3C887.9 144.2 897 142.6 904.9 138.5C918.7 131.6 919.3 117.2 906.2 110.5C901.7 108.3 895.7 107.4 867.1 105C834.1 102.2 822.5 99.7 814.3 93.4C806.2 87.3 803.4 72.1 808.4 61.4C812.8 51.8 823.2 44.5 838 40.3L844.5 38.5 L866 38.5L887.5 38.5 L896.3 40.8C905.5 43.1 917.3 47.6 922.7 50.9L925.8 52.9 L921.8 60.4C919.7 64.6 917.7 68 917.5 68C917.3 68 914.2 66.7 910.6 65C876 49.5 827.2 52.6 826.7 70.3C826.4 80.7 834.9 84.1 867.1 86.5C899.3 88.8 907.1 90.2 918.5 95.4C934.9 103 941.4 120 934.1 136.5C925.6 155.8 893.4 165.4 852.5 160.9ZM6.7 158.4C6.3 158 6 142 6 122.8L6 88 L50.5 88L95 88 L95 96.5L95 105 L60.5 105L26 105 L25.8 131.8L25.5 158.5 L16.5 158.8C11.5 158.9 7.1 158.8 6.7 158.4ZM178 158.5C178 158.2 183.2 148.1 189.6 136L201.2 114 L241.9 113.8L282.7 113.5 L268.1 85.8C260.1 70.5 253.2 58 252.9 58C252.6 58 247.4 67.2 241.4 78.5L230.5 99 L220.2 99C214.6 99 210 98.7 210 98.3C210 97.9 216.9 84.6 225.2 68.8L240.5 40 L252.9 40.2L265.2 40.5 L295.8 98C312.5 129.6 326.5 156.3 326.8 157.3L327.3 159.1 L316.9 158.8L306.5 158.5 L299.5 145.2L292.5 132 L252.6 132.2L212.8 132.5 L205.8 145.8L198.8 159 L188.4 159C182.7 159 178 158.8 178 158.5ZM380 99.5L380 39.9 L389.8 40.2L399.5 40.5 L399.5 99.5L399.5 158.5 L389.8 158.8L380 159.1 L380 99.5ZM452 99.5L452 40 L461.5 40L471 40 L471 90.5L471 141 L503.5 141L536.1 141 L535.8 149.8L535.5 158.5 L493.8 158.8L452 159 L452 99.5ZM987 158.1C987 157.6 992.1 147.6 998.3 135.9L1009.6 114.5 L1050.3 114.2C1072.7 114.1 1091 113.6 1091 113.2C1090.9 111.7 1062.3 58.8 1061.5 58.7C1061.1 58.6 1055.9 67.5 1050.1 78.5L1039.4 98.5 L1028.6 98.8L1017.9 99.1 L1018.8 97.3C1019.3 96.3 1026.4 83 1034.4 67.7L1049.2 40 L1061.4 40L1073.6 40 L1104.8 98.9C1122 131.2 1136 158 1136 158.4C1136 158.7 1131.3 159 1125.5 159L1115.1 159 L1108.3 145.8L1101.5 132.5 L1061.5 132.2L1021.5 132 L1016.3 142.2C1013.4 147.9 1010.1 154 1009 155.8L1007 159 L997 159C991.5 159 987 158.6 987 158.1ZM1189 123.5L1189 88 L1233.5 88L1278 88 L1278 96.5L1278 105 L1243.2 105.2L1208.5 105.5 L1208.2 132.2L1208 159 L1198.5 159L1189 159 L1189 123.5ZM1360.7 158.3C1360.3 158 1360 153.9 1360 149.3L1360 141 L1412 141L1464.1 141 L1463.8 149.8L1463.5 158.5 L1412.4 158.8C1384.3 158.9 1361 158.7 1360.7 158.3ZM1360 82.5L1360 40 L1412 40L1464.1 40 L1463.8 48.8L1463.5 57.5 L1421.8 57.8L1380 58 L1380 73L1380 88 L1422 88L1464 88 L1464 97L1464 106 L1422 106L1380 106 L1380 115.5L1380 125 L1370 125L1360 125 L1360 82.5ZM6.7 72.4C6.3 72 6 64.5 6 55.8L6 40 L66 40L126.1 40 L125.8 48.8L125.5 57.5 L75.8 57.8L26.1 58 L25.8 65.3L25.5 72.5 L16.5 72.8C11.5 72.9 7.1 72.8 6.7 72.4ZM1189 56.5L1189 40 L1248.5 40L1308 40 L1308 49L1308 58 L1258 58L1208 58 L1208 65.5L1208 73 L1198.5 73L1189 73 L1189 56.5Z"/><path fill="#c8001b" fill-rule="evenodd" d="M530 303.1C530 293.1 530.2 285 530.5 285C530.8 285 534.9 287.9 539.7 291.5C544.4 295.1 548.7 298 549.2 298C549.7 298 553.6 295.4 557.8 292.2C562 289 566.1 286 566.8 285.6C567.7 285 568 288.8 568 302.9L568 321 L564.5 321L561 321 L561 310.5C561 304.7 560.7 300 560.4 300C560 300 557.5 301.6 554.9 303.5C552.2 305.4 549.7 307 549.2 307C548.8 307 546.3 305.4 543.6 303.5C540.9 301.6 538.3 300 537.8 300C537.3 300 537 304.6 537.1 310.2L537.3 320.5 L533.6 320.8L530 321.1 L530 303.1ZM646 303L646 285 L655.5 285L665 285 L665 288L665 291 L660.2 291.1C657.6 291.2 655.2 291.2 654.8 291.1C654.3 291.1 654 292.6 654 294.5L654 298 L660.5 298L667 298 L667 301.5L667 305 L660.5 305L654 305 L654 309.5L654 314 L661.6 314L669.1 314 L668.8 317.2L668.5 320.5 L657.2 320.8L646 321.1 L646 303ZM740 303.1L740 285 L749.5 285C759.8 285 764.3 286.4 768.7 291.2C775.8 298.8 773.9 311.7 764.8 317.7L760.7 320.5 L750.4 320.8L740 321.2 L740 303.1ZM835 303L835 285 L838.5 285L842 285 L842 303L842 321 L838.5 321L835 321 L835 303ZM911.2 303C916.3 293.1 920.7 285 921 285C921.3 285 925.7 293.1 930.8 303L940.1 321 L936 321L932 321 L930.8 318.5L929.7 316 L920.8 316L912 316 L910.8 318.5L909.7 321 L905.8 321L901.9 321 L911.2 303ZM759.8 312.6C763.3 310.8 765.4 306.9 765.3 302.6C765.1 295.6 760.9 291.9 752.8 291.7L747.5 291.5 L747.2 302.8L746.9 314 L752 314C754.8 314 758.3 313.4 759.8 312.6ZM923.5 304C922.1 301.2 920.7 299 920.4 299C920 299 916 307.6 916 308.6C916 308.8 918.3 309 921 309L926 309 L923.5 304ZM6 212.5L6 210 L735 210L1464 210 L1464 212.5L1464 215 L735 215L6 215 L6 212.5ZM616.9 189L605.3 188.5 L656.9 99.9C685.3 51.2 709.2 10.3 710.1 8.9L711.7 6.5 L723.9 6.8C733.2 7 735.9 7.4 735.2 8.3C734.7 9 711 49.5 682.5 98.5C654.1 147.5 630.3 187.9 629.6 188.5C628.9 189.1 624 189.3 616.9 189Z"/></symbol></svg>
+
+    <header class="top">
+    <a class="logo" href="/" aria-label="FailSafe Media, home"><svg viewBox="0 0 1470 327" aria-hidden="true" focusable="false"><use href="#fs-logo"/></svg></a>
+    </header>
+
+    <main>
+    <div class="wrap">
+    <div class="hero">
+        <span class="eyebrow">Legal</span>
+        <h1>Privacy Policy for FAIL/SAFE MEDIA</h1>
+        <p class="updated">Last Updated: December 29, 2026</p>
+    </div>
+
+    <nav class="toc" aria-label="On this page">
+        <h2>On this page</h2>
+        <ol>
+        <li><a href="#introduction">Introduction</a></li>
+        <li><a href="#information-we-collect">Information We Collect</a></li>
+        <li><a href="#how-we-use">How We Use Your Information</a></li>
+        <li><a href="#calls-texts-email">Calls, Texts, and Email</a></li>
+        <li><a href="#who-receives">Who Receives Your Information</a></li>
+        <li><a href="#cookies-advertising">Cookies, Pixels, and Advertising</a></li>
+        <li><a href="#your-rights">Your Privacy Rights</a></li>
+        <li><a href="#data-retention">Data Retention</a></li>
+        <li><a href="#data-security">Data Security</a></li>
+        <li><a href="#children">Children</a></li>
+        <li><a href="#international">International Visitors</a></li>
+        <li><a href="#third-party-links">Third-Party Links</a></li>
+        <li><a href="#changes">Changes</a></li>
+        <li><a href="#contact">Contact</a></li>
+        </ol>
+    </nav>
+
+    <article class="policy">
+
+        <section id="introduction">
+        <h2>1. Introduction</h2>
+        <p>FAILSAFE MEDIA LLC, doing business as FAIL/SAFE MEDIA (&ldquo;we,&rdquo; &ldquo;us,&rdquo; &ldquo;our&rdquo;), 168 S River Rd, Bedford, NH 03110, operates failsafe.media (the &ldquo;Site&rdquo;), including our quiz, ad-plan, and call-booking tools. This policy explains what we collect, how we use and share it, and your choices. It applies to business prospects and Site visitors. If you do not agree, please do not use the Site.</p>
+        </section>
+
+        <section id="information-we-collect">
+        <h2>2. Information We Collect</h2>
+        <p><strong>You give us (quiz, forms, booking):</strong></p>
+        <ul>
+            <li>Name, email address, phone number</li>
+            <li>Company name and website</li>
+            <li>How you heard about us (lead source)</li>
+            <li>Monthly revenue range</li>
+            <li>Your booking preference, and any details you share when booking a call</li>
+        </ul>
+        <p><strong>Collected automatically:</strong></p>
+        <ul>
+            <li>IP address, device and browser information, pages viewed, referring site, approximate location</li>
+            <li>Cookie and pixel identifiers, and ad-interaction data</li>
+        </ul>
+        <p><strong>Hashed identifiers:</strong> At the final quiz step, we may send Meta a hashed (one-way encrypted) version of the contact details you entered so Meta can match your visit to ad performance. Your plain-text details are not sent to Meta through this process.</p>
+        </section>
+
+        <section id="how-we-use">
+        <h2>3. How We Use Your Information</h2>
+        <ul>
+            <li><strong>Respond to you:</strong> Deliver your ad plan or quiz results, schedule and hold discovery or sales calls, and answer questions</li>
+            <li><strong>Follow up:</strong> Contact you about FAIL/SAFE services by email, phone call, or text message (see Section 4)</li>
+            <li><strong>Operate and improve:</strong> Run, secure, and improve the Site, and analyze usage</li>
+            <li><strong>Advertising:</strong> Measure our ads and show you our ads on Meta and Google (see Section 6)</li>
+            <li><strong>Protect and comply:</strong> Prevent fraud and abuse, enforce our terms, and meet legal obligations</li>
+        </ul>
+        </section>
+
+        <section id="calls-texts-email">
+        <h2>4. Calls, Texts, and Email</h2>
+        <p>By submitting your phone number or email, you agree we may contact you about your request and our services. This includes calls and texts, which may use automated technology. Consent is not a condition of purchase. Message and data rates may apply, and message frequency varies.</p>
+        <ul>
+            <li><strong>Texts:</strong> Reply STOP to opt out at any time. Reply HELP for help.</li>
+            <li><strong>Email:</strong> Use the unsubscribe link in any email.</li>
+            <li><strong>Anything else:</strong> Email <a href="mailto:info@failsafe.media">info@failsafe.media</a> and we will honor your request promptly.</li>
+        </ul>
+        <p>We do not share phone numbers or SMS opt-in data with third parties for their own marketing.</p>
+        </section>
+
+        <section id="who-receives">
+        <h2>5. Who Receives Your Information</h2>
+        <p>We use service providers who handle data only to help us run our business:</p>
+        <ul>
+            <li><strong>HubSpot:</strong> Stores quiz submissions in our CRM and runs the embedded call-booking calendar.</li>
+            <li><strong>Zapier:</strong> Automatically moves your quiz submission from our forms into HubSpot and Google Sheets.</li>
+            <li><strong>Google Sheets (Google Workspace):</strong> An internal record of submissions, accessible only to authorized team members.</li>
+            <li><strong>Quo:</strong> Our phone and text messaging platform, used to call and text you.</li>
+            <li><strong>Google (Analytics, Ads) and Meta (Pixel):</strong> Analytics and advertising (see Section 6).</li>
+        </ul>
+        <p>We may also disclose information to comply with law, protect rights and safety, or in a business sale or merger.</p>
+        <div class="callout"><p><strong>We do not sell your personal information for money, and we do not sell or share the personal information of anyone we know to be under 16.</strong> Some advertising uses described in Section 6 may count as &ldquo;sharing&rdquo; for cross-context behavioral advertising or &ldquo;targeted advertising&rdquo; under certain state laws. You can opt out (see Section 7).</p></div>
+        </section>
+
+        <section id="cookies-advertising">
+        <h2>6. Cookies, Pixels, and Advertising</h2>
+        <p>We use cookies, pixels, and similar technologies to run the Site and to measure and target ads.</p>
+        <ul>
+            <li><strong>Google Analytics</strong> measures how visitors use the Site (pages, actions, referrer, device, approximate location). It processes IP addresses at collection to estimate location, then discards the raw address. It is linked to <strong>Google Ads</strong>, so analytics data can be shared with our Ads account. For eligible visits outside the EU, Switzerland, and the UK, an encrypted form of the IP address may also reach Google Ads. Opt out: <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">tools.google.com/dlpage/gaoptout</a>. Google&rsquo;s practices: <a href="https://policies.google.com/privacy/partners" target="_blank" rel="noopener noreferrer">policies.google.com/privacy/partners</a>.</li>
+            <li><strong>Meta Pixel</strong> measures ad performance and lets us show you ads on Meta platforms. It may collect browsing activity on our Site and, per Meta&rsquo;s practices, across other sites. Manage preferences in your Facebook or Instagram ad settings.</li>
+            <li><strong>Your controls:</strong> Browser cookie settings, Global Privacy Control (GPC) signals, and the opt-out links above. Blocking cookies may limit some Site features.</li>
+        </ul>
+        <p>These tools are governed by Google&rsquo;s and Meta&rsquo;s own privacy policies.</p>
+        </section>
+
+        <section id="your-rights">
+        <h2>7. Your Privacy Rights</h2>
+        <p>Depending on where you live (including California, Colorado, Connecticut, New Hampshire, Texas, Virginia, and others), you may have the right to know, access, correct, delete, or port your data, and to opt out of targeted advertising, sharing, and sales. We will not discriminate against you for exercising these rights.</p>
+        <p>To exercise them, or to appeal a decision, email <a href="mailto:info@failsafe.media">info@failsafe.media</a>. We may verify your identity first. We respond within the time required by law (generally 45 days). We honor GPC opt-out signals where required.</p>
+        <div class="callout" id="privacy-choices"><p><strong>Opting out of targeted advertising and &ldquo;sharing.&rdquo;</strong> To opt out of the use of cookies and pixels for targeted advertising, you can (a) turn on Global Privacy Control in your browser, which we honor, (b) use the Google Analytics opt-out at <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">tools.google.com/dlpage/gaoptout</a>, (c) adjust ad settings in your Facebook or Instagram account, or (d) email <a href="mailto:info@failsafe.media?subject=Opt%20Out">info@failsafe.media</a> with &ldquo;Opt Out&rdquo; in the subject line and we will process your request.</p></div>
+        </section>
+
+        <section id="data-retention">
+        <h2>8. Data Retention</h2>
+        <ul>
+            <li><strong>Quiz, CRM, and messaging records (HubSpot, Google Sheets, Quo):</strong> Kept for 24 months after your last interaction with us, then deleted or anonymized, unless a longer period is needed for legal, tax, or dispute reasons, or you become a client.</li>
+            <li><strong>Cookies and ad identifiers:</strong> Kept for the lifespan set by each provider, generally up to 24 months.</li>
+        </ul>
+        <p>You can ask us to delete your record at any time.</p>
+        </section>
+
+        <section id="data-security">
+        <h2>9. Data Security</h2>
+        <p>We use reasonable safeguards, including access controls and encrypted connections, and we limit access to people who need it. No method of transmission or storage is completely secure, so we cannot guarantee absolute security.</p>
+        </section>
+
+        <section id="children">
+        <h2>10. Children</h2>
+        <p>The Site is for businesses and is not directed to anyone under 18. We do not knowingly collect data from minors. If we learn we have, we will delete it.</p>
+        </section>
+
+        <section id="international">
+        <h2>11. International Visitors</h2>
+        <p>We operate in the United States, and your information is processed here. If you visit from elsewhere, you consent to this transfer.</p>
+        </section>
+
+        <section id="third-party-links">
+        <h2>12. Third-Party Links</h2>
+        <p>Our Site may link to other sites, including booking and social platforms. We are not responsible for their privacy practices.</p>
+        </section>
+
+        <section id="changes">
+        <h2>13. Changes</h2>
+        <p>We may update this policy. Changes take effect when posted, with the &ldquo;Last Updated&rdquo; date revised. For material changes, we will provide a notice on the Site or by email.</p>
+        </section>
+
+        <section id="contact">
+        <h2>14. Contact</h2>
+        <p>FAILSAFE MEDIA LLC<br>168 S River Rd, Bedford, NH 03110<br>Email: <a href="mailto:info@failsafe.media">info@failsafe.media</a><br>Web: <a href="https://failsafe.media">failsafe.media</a></p>
+        </section>
+
+    </article>
+    </div>
+    </main>
+
+    <footer>
+    <a class="logo" href="/" aria-label="FailSafe Media, home"><svg viewBox="0 0 1470 327" aria-hidden="true" focusable="false"><use href="#fs-logo"/></svg></a>
+    <p>&copy; <span id="yr">2026</span> Fail/Safe Media. 168 S. River Road, Bedford, NH 03110.</p>
+    <div class="links">
+        <a href="/privacy-policy">Privacy Policy</a>
+        <a href="/privacy-policy#privacy-choices">Your Privacy Choices</a>
+    </div>
+    </footer>
+
+    <script>document.getElementById("yr").textContent = new Date().getFullYear();</script>
+{% endblock %}
