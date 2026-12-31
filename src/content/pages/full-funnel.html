@@ -705,7 +705,7 @@ const CONFIG = {
     minRevenueFail: "Less than $30k",
     hubspotPortalId: "50955782",
     hubspotFormGuid: "b6e64455-81be-4e7a-a3e3-2fc2c1c65491",
-    zapierUrl: "https://hooks.zapier.com/hooks/catch/20152757/4i5ptkl/",
+    leadUrl: "/api/lead", 
     meetingsUrl: "https://meetings.hubspot.com/ben-pollack",
     fallbackUrl: "https://failsafe.media"
   }
@@ -1130,6 +1130,7 @@ const CONFIG = {
       '<div class="grid-2"><div class="field"><label for="phone">Phone</label><input id="phone" type="tel" autocomplete="tel"></div><div class="field"><label for="email">Email</label><input id="email" type="email" autocomplete="email"></div></div>' +
       '<div class="field"><label for="website">Company Website</label><input id="website" type="text" autocomplete="url"></div>' +
       '<div class="field"><label for="company">Company Name</label><input id="company" type="text" autocomplete="organization"></div>' +
+      '<div aria-hidden="true" style="position:absolute;left:-9999px"><input id="hpRef" type="text" tabindex="-1" autocomplete="off"></div>' + // Spam trap, leave empty
       '<p class="req">All fields are required.</p>' + CONSENT + '</div></div>' +
     '<div class="step-panel" data-step="5"><div class="done"><div class="ok"><svg width="24" height="18" viewBox="0 0 24 18" fill="none"><path d="M2 9L9 16L22 2" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>' +
       '<div id="confirmYes"><h3>You\'re All Set, <span id="nameYes"></span></h3><p>Grab a time that works for you and we\'ll map out your ad plan.</p></div>' +
@@ -1210,7 +1211,7 @@ const CONFIG = {
     try { fbq("init", CONFIG.pixelId, d); } catch (_) {}
   }
   function submitToZapier() {
-    if (!Q.zapierUrl) return;
+    if (!Q.leadUrl) return;
     const p = new URLSearchParams();
     p.append("firstName", val("firstName")); p.append("lastName", val("lastName")); p.append("email", val("email")); p.append("phone", val("phone"));
     p.append("company", val("company")); p.append("website", val("website")); p.append("leadSource", state.leadSource || "");
@@ -1218,7 +1219,10 @@ const CONFIG = {
     p.append("sms_consent_text_version", SMS_CONSENT_VERSION); p.append("sms_consent_timestamp", consentAt);
     // For a Conversions API step in Zapier: same event ID as the browser Lead (so Meta counts it once) plus Meta's cookies.
     p.append("fbEventId", leadEventId); p.append("fbp", getCookie("_fbp")); p.append("fbc", getCookie("_fbc"));
-    fetch(Q.zapierUrl, { method: "POST", body: p }).catch((err) => console.error("Zapier submit failed", err));
+    p.append("hp_ref", val("hpRef"));
+    fetch(Q.leadUrl, { method: "POST", body: p })
+      .then((res) => { if (!res.ok) console.error("Lead endpoint rejected the submission (status " + res.status + ")"); })
+      .catch((err) => console.error("Zapier submit failed", err));
   }
   quiz.querySelectorAll("[data-group]").forEach((group) => {
     const key = group.dataset.group;
